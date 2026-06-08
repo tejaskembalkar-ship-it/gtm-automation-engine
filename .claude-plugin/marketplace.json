@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "owner": {
     "name": "Tejas Kembalkar",
+    "email": "tejaskembalkar@gmail.com",
     "url": "https://github.com/tejaskembalkar-ship-it/gtm-automation-engine"
   },
   "plugins": [
