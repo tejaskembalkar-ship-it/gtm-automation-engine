@@ -1,8 +1,20 @@
-# GTM Automation Engine
+# gtm-automation-engine
 
-An AI-native go-to-market automation platform for sales, marketing, and revenue operations teams. It packages 67 Claude Code plugins, a governed autonomous outbound loop, and a sales-assistant skill library into one installable marketplace.
+> Agentic GTM automation platform: an autonomous outbound loop (scout → writer → rep → closer) with a governance/compliance gate, heartbeat + shared memory, and a plugin suite.
 
-**Author**: [Tejas Kembalkar](https://github.com/tejaskembalkar-ship-it)
+**What it does.** Runs the full outbound motion end-to-end so one operator covers what used to take a BDR team: finds accounts, qualifies contacts against Rules of Engagement, researches a live "Why Now" trigger, writes personalized outreach, multi-threads the account, and re-engages dormant pipeline — compliant by default.
+
+**Architecture (4 cooperating repos).**
+| Repo | Role |
+|------|------|
+| `gtm-automation-engine` | Sales brain + control center: qualification, list-building, the cold-email formula, multi-threading, re-engagement |
+| [`Argus`](https://github.com/tejaskembalkar-ship-it/Argus) | Reliability + governance: compliance checks, security scanning, verification loops |
+| [`Daedalus`](https://github.com/tejaskembalkar-ship-it/Daedalus) | Self-improving runtime: durable memory, skill creation, scheduled automations |
+| [`Valkyrie`](https://github.com/tejaskembalkar-ship-it/Valkyrie) | Signal research: self-healing scrapers + MCP server for live buying signals |
+
+**Stack.** Python · model-agnostic (Claude Sonnet/Haiku, OpenAI Codex) · MCP servers · runs in Claude Code / Cursor · Salesforce + ZoomInfo integrations · Git/GitHub with Husky pre-commit validation.
+
+**Status.** Active development. Built and maintained by Tejas Kembalkar.
 
 Built with AI-assisted development; third-party components are credited in [NOTICES.md](NOTICES.md).
 
