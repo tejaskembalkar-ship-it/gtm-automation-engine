@@ -13,8 +13,8 @@ usage: /abm-orchestration:plan-plays --tiering "T1:10,T2:40" --window 6w --objec
 - **channels** – optional list (ads, email, direct mail, exec events, social).
 - **offers** – optional predefined offers to include.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Derived from GTM Automation Engine orchestrator model plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Derived from Prometheus orchestrator model plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Start with a **diamond** pattern (strategy intake → parallel pod planning → consolidation) and switch to **pipeline** when play development must stay sequential. Record the chosen pattern in the plan header.
 - **Plan schema**: Every run saves `.claude/plans/plan-<timestamp>.json` including objective, stages, parallel groups, agent assignments, context handoffs, error handling, and success criteria.
@@ -40,7 +40,7 @@ usage: /abm-orchestration:plan-plays --tiering "T1:10,T2:40" --window 6w --objec
 - `account-planner` – maps plays to specific accounts/personas.
 - `personalization` skill – ensures messaging + assets are tailored.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutions (e.g., Account Planner covering Personalization) if a specialist is unavailable.
 - **Escalation triggers**: if tier guardrails (engagement, meeting rate, pipeline add) miss target twice in 48h, notify Marketing + Sales leadership per lifecycle blueprint.
 - **Plan updates**: log changes to cadence, owner, or play scope directly inside the plan JSON to maintain audit trail.

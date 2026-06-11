@@ -13,8 +13,8 @@ usage: /community-orchestration:plan-community-calendar --window 8weeks --channe
 - **audiences** – optional persona/segment filters.
 - **dependencies** – optional notes on launches, campaigns, or partner tie-ins.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Community calendar planning typically runs **pipeline** (signals → themes → programming → resources → publishing). If programming segments (e.g., events vs async drops) run in parallel, capture a **diamond** segment with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing window, channels, task IDs, dependency graph (hosts, moderators, asset teams), error handling, and success metrics (attendance, engagement %, advocacy contributions).
@@ -40,9 +40,9 @@ usage: /community-orchestration:plan-community-calendar --window 8weeks --channe
 - `community-ops` skill – ensures workflows and tooling readiness.
 - `community-analyst` – provides data context for theme prioritization.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Community Ops covering Community Lead) when decision-makers unavailable.
-- **Escalation triggers**: if capacity gaps or moderation risks appear twice in planning reviews, escalate to cross-functional steering committee per GTM Automation Engine rip-cord.
-- **Plan maintenance**: update plan JSON/change log when themes, channels, or dependencies change so audit trail matches GTM Automation Engine standards.
+- **Escalation triggers**: if capacity gaps or moderation risks appear twice in planning reviews, escalate to cross-functional steering committee per Prometheus rip-cord.
+- **Plan maintenance**: update plan JSON/change log when themes, channels, or dependencies change so audit trail matches Prometheus standards.
 
 ---

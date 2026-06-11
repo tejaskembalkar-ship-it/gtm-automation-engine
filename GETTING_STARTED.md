@@ -1,6 +1,6 @@
-# 🎯 Getting Started with Tejas Kembalkar GTM Automation Engine
+# 🎯 Getting Started with Tejas Kembalkar Prometheus
 
-**Welcome!** This guide will help you get up and running with Tejas Kembalkar GTM Automation Engine, even if you've never used Claude Code before.
+**Welcome!** This guide will help you get up and running with Tejas Kembalkar Prometheus, even if you've never used Claude Code before.
 
 ## 📋 Table of Contents
 
@@ -8,7 +8,7 @@
 - [What You'll Need](#what-youll-need)
 - [Step 1: Install Claude Code](#step-1-install-claude-code)
 - [Step 2: Set Up Your First Workspace](#step-2-set-up-your-first-workspace)
-- [Step 3: Add the GTM Automation Engine Marketplace](#step-3-add-the-gtm-automation-engine-marketplace)
+- [Step 3: Add the Prometheus Marketplace](#step-3-add-the-Prometheus-marketplace)
 - [Step 4: Install Your First Plugins](#step-4-install-your-first-plugins)
 - [Step 5: Try Your First Command](#step-5-try-your-first-command)
 - [Next Steps](#next-steps)
@@ -113,7 +113,7 @@ npm install -g @anthropic-ai/claude-code
 
 ### What is a Workspace?
 
-A workspace is like a project folder where Claude Code can access and manage files. For GTM Automation Engine, you'll create a workspace to organize your sales, marketing, and growth work.
+A workspace is like a project folder where Claude Code can access and manage files. For Prometheus, you'll create a workspace to organize your sales, marketing, and growth work.
 
 ### Creating Your Workspace
 
@@ -138,11 +138,11 @@ A workspace is like a project folder where Claude Code can access and manage fil
 
 ---
 
-## Step 3: Add the GTM Automation Engine Marketplace
+## Step 3: Add the Prometheus Marketplace
 
 ### What is a Marketplace?
 
-A marketplace is a collection of plugins (tools and agents) that you can install. The GTM Automation Engine marketplace contains 67 specialized plugins for sales, marketing, and growth teams.
+A marketplace is a collection of plugins (tools and agents) that you can install. The Prometheus marketplace contains 67 specialized plugins for sales, marketing, and growth teams.
 
 ### Adding the Marketplace
 
@@ -244,7 +244,7 @@ If you work across multiple areas, install these versatile plugins:
 /plugin list
 
 # Plugins from specific marketplace
-/plugin list gtm-automation-engine
+/plugin list Prometheus
 ```
 
 ---
@@ -440,7 +440,7 @@ Congratulations! You've successfully:
 
 - ✅ Installed Claude Code
 - ✅ Set up your workspace
-- ✅ Added the GTM Automation Engine marketplace
+- ✅ Added the Prometheus marketplace
 - ✅ Installed your first plugins
 - ✅ Ran your first command
 
@@ -546,7 +546,7 @@ Congratulations! You've successfully:
 A: No! These plugins are designed for business users. Just describe what you need in plain English, and Claude will handle the rest.
 
 **Q: How much does this cost?**
-A: You'll need a Claude account (check [claude.ai](https://claude.ai) for pricing). The GTM Automation Engine plugins themselves are open-source and free to use.
+A: You'll need a Claude account (check [claude.ai](https://claude.ai) for pricing). The Prometheus plugins themselves are open-source and free to use.
 
 **Q: Will this work on my computer?**
 A: Yes! Claude Code works on Windows, macOS, and Linux.

@@ -13,8 +13,8 @@ usage: /community-orchestration:measure-engagement --window 30d --detail full --
 - **experiments** – optional list of programs to analyze.
 - **alert_threshold** – optional metric threshold for escalations.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Engagement measurement typically runs **pipeline** (data → diagnostics → sentiment → experiment readouts → actions). If diagnostics + experiment analysis can run in parallel, log a **diamond** segment with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing window, data feeds, task IDs, dependency graph (analytics, CRM, sentiment tools), error handling, and success metrics (engagement %, advocacy, risk volume).
@@ -40,9 +40,9 @@ usage: /community-orchestration:measure-engagement --window 30d --detail full --
 - `sentiment-analysis` skill – interprets qualitative signals and escalation needs.
 - `community-lead` – receives action plan and drives follow-through.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Community Lead covering Analyst) when analysts unavailable.
-- **Escalation triggers**: if engagement drops below alert_threshold twice or sentiment exposes severe risks, escalate via GTM Automation Engine rip-cord to cross-functional leadership.
-- **Plan maintenance**: update plan JSON/change log when data sources, thresholds, or reporting cadences change to maintain GTM Automation Engine audit parity.
+- **Escalation triggers**: if engagement drops below alert_threshold twice or sentiment exposes severe risks, escalate via Prometheus rip-cord to cross-functional leadership.
+- **Plan maintenance**: update plan JSON/change log when data sources, thresholds, or reporting cadences change to maintain Prometheus audit parity.
 
 ---

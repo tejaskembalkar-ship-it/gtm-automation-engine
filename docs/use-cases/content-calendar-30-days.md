@@ -37,7 +37,7 @@
 ## Prerequisites
 
 - [ ] Claude Code installed
-- [ ] GTM Automation Engine marketplace added
+- [ ] Prometheus marketplace added
 - [ ] `content-marketing` plugin installed
 - [ ] Content topic or theme identified
 

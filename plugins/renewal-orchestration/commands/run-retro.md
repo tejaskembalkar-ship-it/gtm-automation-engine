@@ -13,8 +13,8 @@ usage: /renewal-orchestration:run-retro --segment enterprise --window quarter --
 - **dimensions** – optional grouping (cs-owner, product, geo, persona).
 - **depth** – summary | workshop (adds facilitation guides + templates).
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Derived from GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Derived from Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Retros typically follow **pipeline** (data → analysis → insights → action planning → documentation). If insight synthesis + action planning can run in parallel (workshop mode), log a **diamond** segment with merge gate.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` with objective, scope, task IDs, parallel groups, dependencies (CS Ops, Product, Finance), error handling, and success metrics (closed-loop actions %, renewal uplift, blocker removal).
@@ -41,9 +41,9 @@ usage: /renewal-orchestration:run-retro --segment enterprise --window quarter --
 - `renewal-playbooks` skill – integrates learnings into new plays.
 - `deal-desk` skill – informs pricing/process adjustments.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Exec Sponsor covering Renewal Director) when facilitators unavailable.
-- **Escalation triggers**: if critical blockers repeat across two retros or action items stall beyond SLA, escalate to CRO + Product leadership per GTM Automation Engine rip-cord.
-- **Plan maintenance**: update plan JSON/change log when retro scope, owners, or follow-up workstreams change to maintain GTM Automation Engine audit parity.
+- **Escalation triggers**: if critical blockers repeat across two retros or action items stall beyond SLA, escalate to CRO + Product leadership per Prometheus rip-cord.
+- **Plan maintenance**: update plan JSON/change log when retro scope, owners, or follow-up workstreams change to maintain Prometheus audit parity.
 
 ---

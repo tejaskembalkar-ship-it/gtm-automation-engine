@@ -13,8 +13,8 @@ usage: /intent-signal-orchestration:trigger-plays --playbook "executive-briefing
 - **signals** – optional signal filters or thresholds.
 - **suppress** – true/false to enforce global suppression logic before triggering.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Activation typically runs **pipeline** (eligibility → play assembly → channel execution → telemetry → monitoring). If channel execution fan-out is large, log a **fan-out** section with reconverge guardrail in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing playbook, account set, dependency graph (automation, sales, marketing), error handling, and success metrics (SLA adherence, reply/conversion lift, suppression integrity).
@@ -41,9 +41,9 @@ usage: /intent-signal-orchestration:trigger-plays --playbook "executive-briefing
 - `outbound-plays` skill – provides channel-specific messaging + cadences.
 - `suppression-logic` skill – runs compliance + conflict checks.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Sales Liaison covering Automation Lead) when leads unavailable.
-- **Escalation triggers**: if SLA breaches occur twice or suppression conflicts trigger, execute GTM Automation Engine rip-cord, halt plays, and log remediation in plan JSON.
+- **Escalation triggers**: if SLA breaches occur twice or suppression conflicts trigger, execute Prometheus rip-cord, halt plays, and log remediation in plan JSON.
 - **Plan maintenance**: update plan JSON/change log when playbooks, account lists, or channel mix change to preserve audit traceability.
 
 ---

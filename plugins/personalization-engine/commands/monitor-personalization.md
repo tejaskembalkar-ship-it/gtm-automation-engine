@@ -13,8 +13,8 @@ usage: /personalization-engine:monitor-personalization --initiative "PLG Onboard
 - **dimension** – optional breakdown (profile, channel, cohort).
 - **alert_threshold** – optional KPI threshold to trigger incident items.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Monitoring usually runs **pipeline** (data aggregation → governance scan → experiment readout → issue detection → action plan). If governance + experiments review can run concurrently, capture a **diamond** block with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing initiative, data feeds, dependency graph (data eng, privacy, experimentation), error handling, and success metrics (lift %, incident response time, consent adherence).
@@ -40,7 +40,7 @@ usage: /personalization-engine:monitor-personalization --initiative "PLG Onboard
 - `personalization-architect` – validates experience integrity.
 - `governance` skill – enforces policy checks and approvals.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Governance covering Testing Lead) when leads unavailable.
 - **Escalation triggers**: escalate if alert_threshold breached twice, consent violations appear, or anomaly alerts repeat; log remediation steps in plan JSON.
 - **Plan maintenance**: update plan JSON/change log when metrics, thresholds, or monitoring cadences change to keep audits accurate.

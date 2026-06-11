@@ -13,8 +13,8 @@ usage: /sales-handoff-orchestration:monitor-sla --segment enterprise --window 7d
 - **notify** – optional channel or email for alert delivery.
 - **dimensions** – optional breakdowns (owner, geo, campaign).
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: SLA monitoring usually follows a **pipeline** (aggregation → calculation → diagnostics → actions → alerts). If diagnostics + recommendations can run in parallel, log a **diamond** segment and merge gate.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` with objective, data sources, task IDs, dependencies (dashboards, alert channels), error handling, and success metrics (SLA %, response time, queue depth).
@@ -40,9 +40,9 @@ usage: /sales-handoff-orchestration:monitor-sla --segment enterprise --window 7d
 - `sla-tracking` skill – ensures methodology + thresholds are standardized.
 - `routing-logic` skill – recommends rule adjustments causing delays.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Sales Manager covering RevOps Director) when specialists unavailable.
-- **Escalation triggers**: if SLA compliance stays below threshold for two consecutive windows, trigger escalation to Sales + Marketing leadership and open an incident per GTM Automation Engine rip-cord.
+- **Escalation triggers**: if SLA compliance stays below threshold for two consecutive windows, trigger escalation to Sales + Marketing leadership and open an incident per Prometheus rip-cord.
 - **Plan maintenance**: update plan JSON/change log whenever thresholds, alert channels, or remediation playbooks change.
 
 ---

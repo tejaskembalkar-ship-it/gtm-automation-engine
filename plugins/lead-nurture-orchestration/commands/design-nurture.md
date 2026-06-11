@@ -13,8 +13,8 @@ usage: /lead-nurture-orchestration:design-nurture --goal pipeline --segments "mi
 - **channels** – optional list (email, in-app, ads, SDR assist).
 - **constraints** – optional compliance/brand limitations.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Derived from GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Derived from Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Most nurture builds follow a **pipeline** (brief → architecture → content → branching → measurement). Switch to **diamond** when content mapping and personalization work can run in parallel. Document the pattern in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` with objective, stages, task IDs, parallel groups, context passing (e.g., audience segments), error handling, and success criteria (activation, SQL lift, etc.).
@@ -40,7 +40,7 @@ usage: /lead-nurture-orchestration:design-nurture --goal pipeline --segments "mi
 - `lifecycle-cadence` skill – validates pacing + suppression.
 - `personalization-logic` skill – ensures tailored content blocks.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: note substitutions (e.g., Marketing Ops Partner covering Personalization) if a specialist is unavailable.
 - **Escalation triggers**: if guardrails (drop-off %, unsubscribe, latency) breach twice within 48h, escalate per lifecycle rip-cord (Marketing Director + Sales Director).
 - **Plan maintenance**: When segments, owners, or branching logic change, update the saved plan and reference change log in status packets.

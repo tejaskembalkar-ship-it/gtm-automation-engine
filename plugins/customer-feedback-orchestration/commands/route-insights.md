@@ -13,8 +13,8 @@ usage: /customer-feedback-orchestration:route-insights --themes file://themes.js
 - **broadcast** – true/false toggle to auto-generate comms templates for customers.
 - **tracking** – project tool identifier (asana, jira, notion) for action logging.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Insight routing generally runs **pipeline** (theme intake → owner mapping → action serialization → communications → feedback loop). If action serialization + comms can run in parallel, document a **diamond** block with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing theme set, DRIs, dependency graph (product, CS, marketing, exec), error handling, and success metrics (resolution rate, time-to-close, comms completion).
@@ -41,9 +41,9 @@ usage: /customer-feedback-orchestration:route-insights --themes file://themes.js
 - `stakeholder-ops` skill – governs approvals, cadences, and comms.
 - `insight-synthesis` skill – keeps narratives consistent with source data.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., CX Ops covering Product Liaison) when stakeholders unavailable.
-- **Escalation triggers**: if SLAs for close-the-loop breaching twice or roadmap owners reject actions repeatedly, escalate via GTM Automation Engine rip-cord and log remediation inside plan JSON.
+- **Escalation triggers**: if SLAs for close-the-loop breaching twice or roadmap owners reject actions repeatedly, escalate via Prometheus rip-cord and log remediation inside plan JSON.
 - **Plan maintenance**: update plan JSON/change log when owners, cadences, or tracking tools change to maintain audit parity.
 
 ---

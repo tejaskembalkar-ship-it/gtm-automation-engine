@@ -13,8 +13,8 @@ usage: /referral-program-orchestration:design-referral --goal "pipeline" --audie
 - **regions** – optional list of geo restrictions/compliance considerations.
 - **timeline** – planned launch window.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Referral design typically uses a **diamond** (context ↔ mechanic modeling, converge into governance) or **pipeline**; document choice in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing goals, incentives, dependency graph (legal, finance, ops, partner), error handling, and success criteria (pipeline, CAC, fraud rates).
@@ -40,9 +40,9 @@ usage: /referral-program-orchestration:design-referral --goal "pipeline" --audie
 - `incentive-design` skill – structures payouts and thresholds.
 - `fraud-detection` skill – recommends safeguards.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Partner Ops covering Referral Architect) when decision-makers unavailable.
-- **Escalation triggers**: if compliance blockers or budget overruns appear twice, trigger GTM Automation Engine rip-cord escalation and log remediation in plan JSON.
+- **Escalation triggers**: if compliance blockers or budget overruns appear twice, trigger Prometheus rip-cord escalation and log remediation in plan JSON.
 - **Plan maintenance**: update plan JSON/change log whenever incentives, eligibility rules, or governance cadences change.
 
 ---

@@ -36,7 +36,7 @@
 ## Prerequisites
 
 - [ ] Claude Code installed
-- [ ] GTM Automation Engine marketplace added
+- [ ] Prometheus marketplace added
 - [ ] `email-marketing` plugin installed
 - [ ] Target persona defined
 - [ ] Value proposition clear

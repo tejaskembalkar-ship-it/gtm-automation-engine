@@ -13,8 +13,8 @@ usage: /customer-journey-orchestration:implement-actions --initiative "Onboardin
 - **budget** – optional resource or dollar allocation.
 - **kpis** – optional key metrics to monitor.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Implementation runs **pipeline** (plan → workstreams → change mgmt → measurement → governance). If workstreams can execute in parallel, document a **diamond** segment with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing initiative, timeline, task IDs, parallel groups, dependency graph (marketing, product, ops, enablement), error handling, and success metrics (KPI targets, VOC improvements).
@@ -40,9 +40,9 @@ usage: /customer-journey-orchestration:implement-actions --initiative "Onboardin
 - `governance` skill – ensures approvals + documentation.
 - `voice-of-customer` skill – keeps measurement tied to customer feedback loops.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., CX Strategist covering Journey Ops Owner) if leads unavailable.
-- **Escalation triggers**: if KPIs miss guardrails twice or blockers persist beyond SLA, escalate to CX/Product leadership per GTM Automation Engine rip-cord.
-- **Plan maintenance**: update plan JSON/change log whenever scope, owners, or measurement cadences change to maintain GTM Automation Engine audit parity.
+- **Escalation triggers**: if KPIs miss guardrails twice or blockers persist beyond SLA, escalate to CX/Product leadership per Prometheus rip-cord.
+- **Plan maintenance**: update plan JSON/change log whenever scope, owners, or measurement cadences change to maintain Prometheus audit parity.
 
 ---

@@ -13,8 +13,8 @@ usage: /loyalty-lifecycle-orchestration:monitor-loyalty --window 30d --detail fu
 - **experiments** – optional list of campaigns/tests to review.
 - **alert_threshold** – optional KPI threshold for escalations.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Monitoring typically runs **pipeline** (data → diagnostics → experiments → action plan). If diagnostics and experiment review can run in parallel, document a **diamond** segment with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing window, feeds, task IDs, dependency graph (BI, CRM, experimentation), error handling, and success metrics (retention, liability, engagement lift, alert remediation time).
@@ -40,9 +40,9 @@ usage: /loyalty-lifecycle-orchestration:monitor-loyalty --window 30d --detail fu
 - `loyalty-strategist` – validates roadmap adjustments.
 - `member-insights` skill – ensures segmentation + reporting standards.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Loyalty Strategist covering Analyst) when analysts unavailable.
-- **Escalation triggers**: if alert_threshold is breached twice or liability spikes, trigger GTM Automation Engine rip-cord escalation and record remediation in plan JSON.
+- **Escalation triggers**: if alert_threshold is breached twice or liability spikes, trigger Prometheus rip-cord escalation and record remediation in plan JSON.
 - **Plan maintenance**: update plan JSON/change log when metrics, thresholds, or tooling stack shift to keep audit history accurate.
 
 ---

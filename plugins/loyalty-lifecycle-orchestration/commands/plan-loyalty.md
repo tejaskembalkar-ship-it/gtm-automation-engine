@@ -13,8 +13,8 @@ usage: /loyalty-lifecycle-orchestration:plan-loyalty --goal retention --tiers 3 
 - **personas** – optional comma-separated member segments.
 - **constraints** – optional compliance or platform notes.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Loyalty design generally follows a **diamond** (research ↔ modeling in parallel, converge into governance) or **pipeline** if run sequentially; document choice in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing tiers, benefit assumptions, financial guardrails, dependency graph (legal, finance, ops), error handling, and success criteria (retention, NRR, cost/point).
@@ -40,9 +40,9 @@ usage: /loyalty-lifecycle-orchestration:plan-loyalty --goal retention --tiers 3 
 - `loyalty-modeling` skill – calculates economics and guardrails.
 - `member-insights-analyst` – validates segment assumptions.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., loyalty-ops covering strategist) when key approvers unavailable.
-- **Escalation triggers**: escalate if modeling shows negative ROI twice or compliance blockers arise; follow GTM Automation Engine rip-cord path and log in plan JSON.
+- **Escalation triggers**: escalate if modeling shows negative ROI twice or compliance blockers arise; follow Prometheus rip-cord path and log in plan JSON.
 - **Plan maintenance**: update plan JSON/change log whenever tiers, budgets, or guardrails shift so audit reviewers see history.
 
 ---

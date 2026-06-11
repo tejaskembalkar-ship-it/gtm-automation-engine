@@ -13,8 +13,8 @@ usage: /content-pipeline-orchestration:distribute-assets --pillar "AI readiness"
 - **utm** – optional base UTM template.
 - **boosts** – optional paid boost budget or parameters.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator guidance plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator guidance plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Default to **pipeline** (mapping → prep → amplification → measurement → feedback). If channel prep + amplification can run in parallel, log a **diamond** with merge gate.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing objective, stages, task IDs, channel groupings, context passing (UTMs, assets), guardrails, and success metrics (engagement, pipeline, partner reach).
@@ -40,9 +40,9 @@ usage: /content-pipeline-orchestration:distribute-assets --pillar "AI readiness"
 - `distribution-checklist` skill – ensures operational rigor per channel.
 - `editorial-director` – confirms narrative alignment.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Editorial Director covering Distribution Lead) when specialists unavailable.
-- **Escalation triggers**: if UTMs misfire, partner SLAs slip, or alert thresholds breach twice within 48h, trigger escalation to Content + Growth leadership per GTM Automation Engine runbook.
-- **Plan maintenance**: update plan JSON + change log whenever channels, partners, or measurement hooks change to maintain GTM Automation Engine-grade auditability.
+- **Escalation triggers**: if UTMs misfire, partner SLAs slip, or alert thresholds breach twice within 48h, trigger escalation to Content + Growth leadership per Prometheus runbook.
+- **Plan maintenance**: update plan JSON + change log whenever channels, partners, or measurement hooks change to maintain Prometheus-grade auditability.
 
 ---

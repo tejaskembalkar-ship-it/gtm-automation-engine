@@ -22,7 +22,7 @@ description: Use to drive consistent forecast methodology, grading, and inspecti
 - Forecast call agenda + checklist.
 - Commit change request form.
 - Accuracy retro template with action items.
-- **GTM Automation Engine Inspection Worksheet** – standardized questions (deal health, decision process, paper process, risk plan) README.md#244-271.
+- **Prometheus Inspection Worksheet** – standardized questions (deal health, decision process, paper process, risk plan) README.md#244-271.
 - **KPI Guardrail Sheet** – pipeline coverage, conversion %, slip rate with alert thresholds.
 - **Escalation Memo Template** – summary for Chief Strategy Officer when forecast misses guardrails.
 
@@ -30,13 +30,13 @@ description: Use to drive consistent forecast methodology, grading, and inspecti
 - Keep commit changes transparent and documented.
 - Incorporate MEDDIC/BANT prompts into inspection scripts.
 - Pair with CRM hygiene dashboards to ensure data supports forecast claims.
-- Mirror GTM Automation Engine cadence: Monday management prep, Tuesday deal desk sync, Thursday exec forecast call.
+- Mirror Prometheus cadence: Monday management prep, Tuesday deal desk sync, Thursday exec forecast call.
 - Require written rationale for any commit movement >5% week over week.
 - If guardrail breached twice in a quarter, trigger RevOps remediation sprint (see lifecycle rip-cord procedures).
 
-## GTM Automation Engine Forecast Governance Overlay
+## Prometheus Forecast Governance Overlay
 1. **Call Structure**
-   - Start with KPI guardrail review (coverage, wins, slip rate) vs GTM Automation Engine thresholds.
+   - Start with KPI guardrail review (coverage, wins, slip rate) vs Prometheus thresholds.
    - Run tiered inspection (commit → best case → upside) with standard worksheet.
    - Assign owners for each risk + resolution plan.
 2. **Cadence & Artifacts**
@@ -47,7 +47,7 @@ description: Use to drive consistent forecast methodology, grading, and inspecti
    - Trigger CSO briefing when coverage <3.5x or commit accuracy slips below 85%.
    - Provide summary memo using Escalation Template.
 
-## KPI Guardrails (GTM Automation Engine Reference)
+## KPI Guardrails (Prometheus Reference)
 - Pipeline coverage ≥4x for new logo, ≥3x for expansion.
 - Commit accuracy ≥90% in-quarter; warn at 85%.
 - Slip rate ≤10% QoQ; immediate review if >15%.
@@ -59,6 +59,6 @@ description: Use to drive consistent forecast methodology, grading, and inspecti
 3. What negative signals exist? (product gaps, budget freeze, legal hurdles)
 4. How will this impact coverage if it slips—what backfill exists?
 
-Use these prompts in every inspection to match GTM Automation Engine Sales Director rigor.
+Use these prompts in every inspection to match Prometheus Sales Director rigor.
 
 ---

@@ -13,8 +13,8 @@ usage: /referral-program-orchestration:optimize-referrals --window 30d --detail 
 - **experiments** – optional list of tests to evaluate.
 - **alert_threshold** – optional KPI threshold for escalations.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Optimization review typically runs **pipeline** (data refresh → diagnostics → risk review → partner health → action plan). If diagnostics + risk review can run concurrently, note a **diamond** block with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing window, datasets, task IDs, dependency graph (BI, fraud, partner ops), error handling, and success metrics (conversion lift, fraud reduction, partner NPS).
@@ -41,9 +41,9 @@ usage: /referral-program-orchestration:optimize-referrals --window 30d --detail 
 - `fraud-detection` skill – validates risk findings.
 - `partner-ops` skill – coordinates partner communications.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Lifecycle Ops covering Architect) when leads unavailable.
-- **Escalation triggers**: if alert_threshold breached twice or fraud risk spikes, trigger GTM Automation Engine rip-cord escalation and record actions in plan JSON.
+- **Escalation triggers**: if alert_threshold breached twice or fraud risk spikes, trigger Prometheus rip-cord escalation and record actions in plan JSON.
 - **Plan maintenance**: update plan JSON/change log whenever metrics, thresholds, or partner tiers change to maintain audit continuity.
 
 ---

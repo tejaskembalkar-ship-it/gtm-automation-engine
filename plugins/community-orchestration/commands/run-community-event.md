@@ -14,8 +14,8 @@ usage: /community-orchestration:run-community-event --event "Product AMA" --date
 - **audience** – optional persona/community segment.
 - **goals** – optional KPIs (registrations, NPS, product adoption prompt).
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Live event orchestration generally runs **pipeline** (brief → run-of-show → moderation → promotion → follow-up). If moderation + promotion can run in parallel, document a **diamond** segment with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing event details, task IDs, dependency graph (hosts, ops, tooling, accessibility), error handling, and success metrics (attendance, engagement rate, CSAT/NPS).
@@ -42,9 +42,9 @@ usage: /community-orchestration:run-community-event --event "Product AMA" --date
 - `community-ops` skill – ensures tooling + workflows are ready.
 - `escalation` skill – provides incident handling guidance.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Moderator covering Community Lead) when hosts unavailable.
-- **Escalation triggers**: if incidents breach guardrails (e.g., harassment, platform failure) escalate immediately per GTM Automation Engine rip-cord; log remediation in plan JSON.
-- **Plan maintenance**: update plan JSON/change log when hosts, formats, or tooling stack change so audit trail mirrors GTM Automation Engine procedures.
+- **Escalation triggers**: if incidents breach guardrails (e.g., harassment, platform failure) escalate immediately per Prometheus rip-cord; log remediation in plan JSON.
+- **Plan maintenance**: update plan JSON/change log when hosts, formats, or tooling stack change so audit trail mirrors Prometheus procedures.
 
 ---

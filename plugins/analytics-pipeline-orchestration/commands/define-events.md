@@ -13,8 +13,8 @@ usage: /analytics-pipeline-orchestration:define-events --use_case "pipeline velo
 - **constraints** – optional legal/compliance requirements.
 - **timeline** – optional delivery date.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Instrumentation typically runs **pipeline** (requirements → catalog → governance → QA → change mgmt). If governance + QA can run parallel, log a **diamond** segment with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing objective, data sources, task IDs, dependencies, context passing (schemas, privacy notes), error handling, and success metrics (coverage %, defect ceiling).
@@ -40,9 +40,9 @@ usage: /analytics-pipeline-orchestration:define-events --use_case "pipeline velo
 - `instrumentation` skill – enforces schema + consent rules.
 - `quality-gates` skill – defines QA expectations.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., BI Publisher covering QA) if specialists unavailable.
-- **Escalation triggers**: if instrumentation defects or compliance blockers breach guardrails twice in 48h, escalate to Data + Legal leadership, triggering GTM Automation Engine-style rip-cord.
+- **Escalation triggers**: if instrumentation defects or compliance blockers breach guardrails twice in 48h, escalate to Data + Legal leadership, triggering Prometheus-style rip-cord.
 - **Plan maintenance**: update plan JSON/change log whenever events, schemas, or governance rules change to keep analytics audit-ready.
 
 ---

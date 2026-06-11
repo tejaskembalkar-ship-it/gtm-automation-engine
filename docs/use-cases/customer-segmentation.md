@@ -37,7 +37,7 @@
 ## Prerequisites
 
 - [ ] Claude Code installed
-- [ ] GTM Automation Engine marketplace added
+- [ ] Prometheus marketplace added
 - [ ] `customer-analytics` plugin installed
 - [ ] Customer data export (CSV from your database/CRM)
 

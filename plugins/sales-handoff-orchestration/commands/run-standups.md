@@ -13,8 +13,8 @@ usage: /sales-handoff-orchestration:run-standups --segment enterprise --hosts "r
 - **interval** – default daily; override for weekly/bi-weekly.
 - **notes** – optional agenda additions or urgent topics.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Based on GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Based on Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Standups typically run **pipeline** (data prep → agenda → discussion → broadcast → accountability). If discussion capture + broadcast can run in parallel (async mode), document a **diamond** segment with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing objective, schedule, task IDs, dependencies (dashboards, channels), error handling, and success metrics (response SLAs, blocker resolution %, queue depth).
@@ -40,9 +40,9 @@ usage: /sales-handoff-orchestration:run-standups --segment enterprise --hosts "r
 - `sales-manager` – adds coaching notes + follow-up expectations.
 - `enablement-kit` skill – links relevant scripts, talk tracks, or collateral.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., RevOps Director covering Lifecycle Coordinator) when specialists unavailable.
-- **Escalation triggers**: if blockers remain unresolved for two standups or SLAs keep missing, escalate to Sales + Marketing leadership per GTM Automation Engine rip-cord playbook.
-- **Plan maintenance**: update plan JSON/change log whenever cadence, hosts, or tooling links change to maintain GTM Automation Engine-grade auditability.
+- **Escalation triggers**: if blockers remain unresolved for two standups or SLAs keep missing, escalate to Sales + Marketing leadership per Prometheus rip-cord playbook.
+- **Plan maintenance**: update plan JSON/change log whenever cadence, hosts, or tooling links change to maintain Prometheus-grade auditability.
 
 ---

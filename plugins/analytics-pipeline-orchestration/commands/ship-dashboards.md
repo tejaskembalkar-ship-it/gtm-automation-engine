@@ -13,8 +13,8 @@ usage: /analytics-pipeline-orchestration:ship-dashboards --use_case "pipeline ve
 - **access** – optional role-based access requirements.
 - **alerts** – optional alert thresholds or anomaly rules.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Based on GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Based on Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Dashboard launches typically run **pipeline** (requirements → visualization → publishing → enablement → monitoring). If publishing + enablement can proceed in parallel, log a **diamond** segment and merge gate.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` with objective, visualization stages, task IDs, parallel groups, dependency graph (models, permissions), error handling, and success metrics (adoption %, freshness, alert SLA).
@@ -40,9 +40,9 @@ usage: /analytics-pipeline-orchestration:ship-dashboards --use_case "pipeline ve
 - `visualization-patterns` skill – enforces design best practices.
 - `quality-gates` skill – ensures data + refresh checks.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Analytics Data Strategist covering BI Publisher) when specialists unavailable.
 - **Escalation triggers**: if adoption, freshness, or alert guardrails breach twice in 48h, escalate to Analytics + GTM leadership and trigger rollback plan.
-- **Plan maintenance**: update plan JSON/change log whenever visual specs, access rules, or monitoring hooks change to maintain GTM Automation Engine-grade auditability.
+- **Plan maintenance**: update plan JSON/change log whenever visual specs, access rules, or monitoring hooks change to maintain Prometheus-grade auditability.
 
 ---

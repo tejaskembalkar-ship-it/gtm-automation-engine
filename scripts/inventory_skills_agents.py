@@ -109,6 +109,6 @@ def scan_repo(root_dir):
     return inventory
 
 if __name__ == "__main__":
-    root_dir = "/Users/admac/Developer/github/claude-gtm-automation-engine"
+    root_dir = "/Users/admac/Developer/github/claude-Prometheus"
     inventory = scan_repo(root_dir)
     print(json.dumps(inventory, indent=2))

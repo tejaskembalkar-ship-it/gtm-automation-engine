@@ -13,8 +13,8 @@ usage: /customer-journey-orchestration:prioritize-gaps --persona "IT Director" -
 - **criteria** – optional weighting scheme (impact, effort, urgency, customer value).
 - **dependencies** – optional notes about systems/teams involved.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Gap prioritization generally runs **pipeline** (aggregation → scoring → owner mapping → roadmap → comms). If scoring + owner mapping can run in parallel (multiple pods), document a **diamond** segment with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` with persona/scope, task IDs, weighting criteria, parallel groups, dependency graph (ops, product, eng), error handling, and success metrics (gap closure %, CSAT uplift, time-to-fix).
@@ -40,9 +40,9 @@ usage: /customer-journey-orchestration:prioritize-gaps --persona "IT Director" -
 - `journey-mapping` skill – ensures gap definitions align with map standards.
 - `voice-of-customer` skill – keeps scoring grounded in customer evidence.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., CX Strategist covering Journey Ops Owner) when resource owners unavailable.
-- **Escalation triggers**: if high-impact gaps remain unassigned after two checkpoints or portfolio balance violates guardrails, escalate to CX/Product leadership per GTM Automation Engine rip-cord.
-- **Plan maintenance**: update plan JSON/change log whenever scoring criteria, owners, or dependencies change to maintain GTM Automation Engine audit parity.
+- **Escalation triggers**: if high-impact gaps remain unassigned after two checkpoints or portfolio balance violates guardrails, escalate to CX/Product leadership per Prometheus rip-cord.
+- **Plan maintenance**: update plan JSON/change log whenever scoring criteria, owners, or dependencies change to maintain Prometheus audit parity.
 
 ---

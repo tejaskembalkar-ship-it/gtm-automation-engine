@@ -13,8 +13,8 @@ usage: /intent-signal-orchestration:connect-signals --sources "bombora,g2,produc
 - **window** – lookback period (e.g., 30d) for initial sync.
 - **warehouse** – destination schema or dataset identifier.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Signal connection typically runs **pipeline** (inventory → schema → pipelines → quality → activation). If schema mapping + pipeline provisioning run in parallel, document a **diamond** block with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing source inventory, auth, task IDs, dependency graph (data eng, security, RevOps), error handling, and success metrics (freshness, coverage %, SLA compliance).
@@ -40,9 +40,9 @@ usage: /intent-signal-orchestration:connect-signals --sources "bombora,g2,produc
 - `automation-lead` – configures pipelines and alerting.
 - `signal-scoring` skill – validates data completeness for scoring weights.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., automation-lead covering analyst) when owners unavailable.
-- **Escalation triggers**: escalate if freshness SLAs miss twice or security reviews fail; log remediation in plan JSON per GTM Automation Engine rip-cord.
+- **Escalation triggers**: escalate if freshness SLAs miss twice or security reviews fail; log remediation in plan JSON per Prometheus rip-cord.
 - **Plan maintenance**: update plan JSON/change log whenever sources, schemas, or monitoring thresholds change to maintain audit continuity.
 
 ---

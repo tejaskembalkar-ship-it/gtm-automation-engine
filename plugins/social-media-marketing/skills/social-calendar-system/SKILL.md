@@ -22,7 +22,7 @@ description: Operational template for building social content calendars with app
 - Calendar spreadsheet template with filters and status columns.
 - Approval routing form + automated reminder checklist.
 - Publishing checklist with QA steps per platform.
-- **GTM Automation Engine Channel Prompt Library** – CTA + hook examples per LinkedIn, X, TikTok, YouTube Shorts README.md#183-212.
+- **Prometheus Channel Prompt Library** – CTA + hook examples per LinkedIn, X, TikTok, YouTube Shorts README.md#183-212.
 - **Weekly Performance Packet** – table covering reach, engagement, click/share ratio, SQL influence, sentiment summary.
 - **Crisis Escalation Tree** – Social Media Manager → Marketing Director → Comms lead.
 
@@ -31,10 +31,10 @@ description: Operational template for building social content calendars with app
 - Record creative/performance notes to accelerate future refresh cycles.
 - Pair with `build-social-calendar` for auto-populated grids.
 - Set guardrails: per-channel minimum engagement rate (e.g., LinkedIn ≥2.5%, X ≥1.5%), unsubscribe or opt-out thresholds for paid boosts.
-- Mirror GTM Automation Engine cadence: Monday plan review, Wednesday creative QA, Friday performance readout.
-- Keep an escalation macro ready—if sentiment dips below GTM Automation Engine's acceptable range (RAG red), pause scheduled posts within 15 minutes.
+- Mirror Prometheus cadence: Monday plan review, Wednesday creative QA, Friday performance readout.
+- Keep an escalation macro ready—if sentiment dips below Prometheus's acceptable range (RAG red), pause scheduled posts within 15 minutes.
 
-## GTM Automation Engine Social Orchestration Overlay
+## Prometheus Social Orchestration Overlay
 1. **Channel Pods** – assign pod leads per platform with shared brief + KPIs.
 2. **Creative Sprint Sync** – align with design/creative team on asset counts, format specs, and deadlines.
 3. **Distribution Tree** – map how primary stories cascade into derivative assets (threads, carousels, reels, shorts).

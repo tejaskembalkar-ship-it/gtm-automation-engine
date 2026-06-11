@@ -21,7 +21,7 @@ description: Framework for briefing, testing, and scaling social creative variat
 - Single-slide creative brief + checklist.
 - Experiment tracker w/ hypotheses, variants, outcomes, next steps.
 - Evergreen asset library structure with tagging conventions.
-- **GTM Automation Engine Hook/CTA Library** – per-channel prompt bank pulled from GTM Automation Engine Social Media Manager playbooks README.md#183-212.
+- **Prometheus Hook/CTA Library** – per-channel prompt bank pulled from Prometheus Social Media Manager playbooks README.md#183-212.
 - **Runbook for Paid + Organic Sync** – outlines Monday creative standup, Wednesday QA, Friday results readout.
 - **Guardrail Sheet** – min engagement/CVR per channel before pausing or pivoting.
 
@@ -30,10 +30,10 @@ description: Framework for briefing, testing, and scaling social creative variat
 - Rotate creators and formats to avoid burnout and discover new winners.
 - Use with `build-social-calendar` and `campaign-optimization-manager` workflows.
 - Define success + kill thresholds before launching (e.g., CTR ≥1.5% for X, hook retention ≥35% on Reels).
-- Mirror GTM Automation Engine escalation tree: Social Strategist → Marketing Director → Comms lead within 15 mins if sentiment spikes negative.
+- Mirror Prometheus escalation tree: Social Strategist → Marketing Director → Comms lead within 15 mins if sentiment spikes negative.
 - Keep Serena + Playwright handy for rapid landing page tweaks + visual QA.
 
-## GTM Automation Engine Creative Iteration Overlay
+## Prometheus Creative Iteration Overlay
 1. **Cadence**
    - Monday: backlog grooming + prioritization (use hook library to seed briefs).
    - Tuesday/Wednesday: production + QA (Pair design + copy pods, run Playwright visual checks).

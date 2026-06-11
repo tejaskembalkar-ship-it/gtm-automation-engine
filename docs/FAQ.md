@@ -2,20 +2,20 @@
 
 ## Getting Started
 
-### What is Tejas Kembalkar GTM Automation Engine?
-Tejas Kembalkar GTM Automation Engine is a free, open-source collection of 67 specialized plugins for Claude Code that help sales, marketing, and growth teams automate their daily work. Think of it as having 92 AI assistants ready to help with tasks like finding leads, writing emails, creating content, and analyzing data.
+### What is Tejas Kembalkar Prometheus?
+Tejas Kembalkar Prometheus is a free, open-source collection of 67 specialized plugins for Claude Code that help sales, marketing, and growth teams automate their daily work. Think of it as having 92 AI assistants ready to help with tasks like finding leads, writing emails, creating content, and analyzing data.
 
 ### Do I need to know how to code?
-**No!** Tejas Kembalkar GTM Automation Engine is designed for business users with zero coding experience. You simply type what you want to do in plain English, and the AI agents do the work for you.
+**No!** Tejas Kembalkar Prometheus is designed for business users with zero coding experience. You simply type what you want to do in plain English, and the AI agents do the work for you.
 
 ### How much does it cost?
-**It's completely free!** Tejas Kembalkar GTM Automation Engine is open-source (MIT licensed), which means you can use it forever without paying anything. If you find it valuable, you can optionally [support the project](https://buymeacoffee.com/tejaskembalkar-ship-it).
+**It's completely free!** Tejas Kembalkar Prometheus is open-source (MIT licensed), which means you can use it forever without paying anything. If you find it valuable, you can optionally [support the project](https://buymeacoffee.com/tejaskembalkar-ship-it).
 
-### What's the difference between Claude Code and Tejas Kembalkar GTM Automation Engine?
+### What's the difference between Claude Code and Tejas Kembalkar Prometheus?
 - **Claude Code** is the platform (like a web browser)
-- **Tejas Kembalkar GTM Automation Engine** is a plugin marketplace you add to Claude Code (like browser extensions)
+- **Tejas Kembalkar Prometheus** is a plugin marketplace you add to Claude Code (like browser extensions)
 
-Think of it this way: Claude Code is your car, and GTM Automation Engine are the specialized tools in your trunk.
+Think of it this way: Claude Code is your car, and Prometheus are the specialized tools in your trunk.
 
 ### How long does it take to get started?
 Most users are up and running in **10-15 minutes**. Follow our [Getting Started Guide](GETTING_STARTED.md) for step-by-step instructions.
@@ -32,7 +32,7 @@ Most users are up and running in **10-15 minutes**. Follow our [Getting Started 
 
 See our [Getting Started Guide](GETTING_STARTED.md) for detailed instructions.
 
-### How do I add the GTM Automation Engine marketplace?
+### How do I add the Prometheus marketplace?
 Once Claude Code is installed:
 1. Open Claude Code
 2. Type: `/plugin marketplace add tejaskembalkar-ship-it/gtm-automation-engine`
@@ -260,7 +260,7 @@ You need access to Claude Code, which has:
 - **Pro tier**: $20/month for higher limits
 - **Team tier**: Custom pricing
 
-The GTM Automation Engine plugins work with any tier.
+The Prometheus plugins work with any tier.
 
 ### Can I use this commercially?
 **Yes!** The MIT License allows commercial use. Use it to:
@@ -336,7 +336,7 @@ Yes! Many plugins support automation and can be chained together. See [Workflow 
 - **GTM-specific**: Pre-built for common GTM tasks
 
 ### Should I use this or hire a VA?
-Use both! GTM Automation Engine handle:
+Use both! Prometheus handle:
 - Repetitive tasks (lead research, content drafts)
 - Data analysis
 - Template creation

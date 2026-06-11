@@ -36,7 +36,7 @@
 ## Prerequisites
 
 - [ ] Claude Code installed
-- [ ] GTM Automation Engine marketplace added
+- [ ] Prometheus marketplace added
 - [ ] `social-media` plugin installed
 - [ ] Brand voice defined
 - [ ] Content themes identified

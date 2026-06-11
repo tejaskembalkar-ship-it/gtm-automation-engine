@@ -13,8 +13,8 @@ usage: /sales-handoff-orchestration:define-handoff --segment enterprise --goal p
 - **capacity** – optional SDR/AE capacity notes to shape routing rules.
 - **dependencies** – optional systems/content that must be ready (scoring, sequences, talk tracks).
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Derived from GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Derived from Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Handoff design usually follows a **pipeline** (intake → routing → SLA modeling → enablement → approvals). If routing + enablement prep can run in parallel, log a **diamond** segment with merge gate.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` with objective, tasks, dependencies (data, tooling), context passing (scoring configs), error handling, and success metrics (SLA %, acceptance rate, conversion lift).
@@ -40,9 +40,9 @@ usage: /sales-handoff-orchestration:define-handoff --segment enterprise --goal p
 - `routing-logic` skill – enforces qualification + assignment best practices.
 - `enablement-kit` skill – ensures supporting assets are ready.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Sales Manager covering RevOps Director) when specialists unavailable.
-- **Escalation triggers**: if SLA breaches or routing failures exceed guardrails twice in 48h, trigger escalation to Sales + Marketing leadership per GTM Automation Engine rip-cord.
-- **Plan maintenance**: update plan JSON whenever segments, routing logic, or enablement requirements change so audit trail mirrors GTM Automation Engine standards.
+- **Escalation triggers**: if SLA breaches or routing failures exceed guardrails twice in 48h, trigger escalation to Sales + Marketing leadership per Prometheus rip-cord.
+- **Plan maintenance**: update plan JSON whenever segments, routing logic, or enablement requirements change so audit trail mirrors Prometheus standards.
 
 ---

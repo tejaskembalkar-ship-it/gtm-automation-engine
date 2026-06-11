@@ -1,8 +1,8 @@
-# CLAUDE.md - GTM Automation Engine
+# CLAUDE.md - Prometheus
 
 ## Project Overview
 
-**GTM Automation Engine** is an AI-powered automation platform for Go-To-Market teams. It provides 67 specialized plugins with 203 AI agents, 243 business skills, and 20+ workflow orchestrators designed for sales, marketing, growth, customer success, and revenue operations teams.
+**Prometheus** is an AI-powered automation platform for Go-To-Market teams. It provides 67 specialized plugins with 203 AI agents, 243 business skills, and 20+ workflow orchestrators designed for sales, marketing, growth, customer success, and revenue operations teams.
 
 **Purpose:** Automate repetitive GTM work across prospecting, content creation, analytics, and campaign orchestration.
 
@@ -13,7 +13,7 @@
 ## Repository Structure
 
 ```
-gtm-automation-engine/
+Prometheus/
 ├── .claude-plugin/
 │   └── marketplace.json          # Plugin marketplace definition (67 plugins)
 ├── plugins/                       # 67 GTM-focused plugins
@@ -346,7 +346,7 @@ description: What it does...        # Required (max 1024 chars)
 license: Apache-2.0                 # Optional
 compatibility: Claude Code          # Optional
 metadata:                           # Optional
-  author: gtm-automation-engine
+  author: Prometheus
   version: "1.0"
   category: sales|marketing|growth
 ---

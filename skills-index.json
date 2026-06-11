@@ -1,5 +1,8 @@
 {
   "version": "1.0",
+  "project_display_name": "Prometheus",
+  "project_technical_id": "tejaskembalkar-ship-it/gtm-automation-engine",
+  "compatibility_note": "Technical marketplace/plugin ID remains gtm-automation-engine for backward compatibility.",
   "generated_from": ".claude-plugin/marketplace.json",
   "total_skills": 263,
   "categories": {

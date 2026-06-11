@@ -1,6 +1,6 @@
-# Contributing to Tejas Kembalkar GTM Automation Engine
+# Contributing to Tejas Kembalkar Prometheus
 
-Thank you for your interest in contributing to Tejas Kembalkar GTM Automation Engine! This document provides guidelines and instructions for contributing to this project.
+Thank you for your interest in contributing to Tejas Kembalkar Prometheus! This document provides guidelines and instructions for contributing to this project.
 
 ## Table of Contents
 
@@ -30,7 +30,7 @@ This project adheres to a Code of Conduct that all contributors are expected to 
 ### Repository Structure
 
 ```
-gtm-automation-engine/
+Prometheus/
 ├── .claude-plugin/
 │   └── marketplace.json          # Plugin marketplace definition
 ├── plugins/
@@ -48,7 +48,7 @@ gtm-automation-engine/
 1. **Fork and Clone**
    ```bash
    git clone https://github.com/tejaskembalkar-ship-it/gtm-automation-engine.git
-   cd gtm-automation-engine
+   cd Prometheus
    ```
 
 2. **Install Pre-commit Hooks**
@@ -144,7 +144,7 @@ description: What it does...        # Required (max 1024 chars)
 license: Apache-2.0                 # Recommended
 compatibility: Claude Code          # Recommended
 metadata:                           # Recommended
-  author: gtm-automation-engine
+  author: Prometheus
   version: "1.0"
   category: sales|marketing|growth|orchestration
 ---
@@ -352,4 +352,4 @@ If you have questions not covered here:
 3. Open a new Discussion
 4. Reach out to maintainers
 
-Thank you for contributing to Tejas Kembalkar GTM Automation Engine! 🚀
+Thank you for contributing to Tejas Kembalkar Prometheus! 🚀

@@ -13,8 +13,8 @@ usage: /content-pipeline-orchestration:plan-pillar --theme "AI readiness" --wind
 - **audiences** – optional persona/vertical list.
 - **goals** – optional KPIs (pipeline, subscribers, product adoption).
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Derived from GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Derived from Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Default to **pipeline** (brief → hero asset → derivatives → owners → distribution). Use **diamond** when creative pods and distribution prep can run in parallel; document the pattern in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` with objective, asset stages, task IDs, parallel groups, dependency graph, error handling, and success criteria (e.g., MQL, pipeline, share of voice).
@@ -40,9 +40,9 @@ usage: /content-pipeline-orchestration:plan-pillar --theme "AI readiness" --wind
 - `editorial-calendar` skill – enforces cadence + governance.
 - `asset-tracking` skill – maps resources + dependencies.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Creative Producer covering Distribution Lead) when specialists unavailable.
-- **Escalation triggers**: if asset delivery or channel guardrails (cadence, QA defects) breach twice within 48h, trigger escalation to Content + Growth leadership per GTM Automation Engine playbook.
-- **Plan maintenance**: Every scope change (asset count, owner, channel) must update the plan JSON and change log to maintain parity with GTM Automation Engine audits.
+- **Escalation triggers**: if asset delivery or channel guardrails (cadence, QA defects) breach twice within 48h, trigger escalation to Content + Growth leadership per Prometheus playbook.
+- **Plan maintenance**: Every scope change (asset count, owner, channel) must update the plan JSON and change log to maintain parity with Prometheus audits.
 
 ---

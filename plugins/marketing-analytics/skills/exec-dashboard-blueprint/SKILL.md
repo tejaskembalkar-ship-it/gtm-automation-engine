@@ -21,25 +21,25 @@ description: Layout and storytelling guide for marketing analytics executive das
 - 3-slide deck structure (headline, KPIs, actions).
 - Dashboard wireframe with recommended chart types + layout.
 - Annotation checklist ensuring context + next steps accompany data.
-- **GTM Automation Engine KPI Guardrail Sheet** – baseline vs target vs alert ranges for reach, pipeline, win rate, CAC payback README.md#214-241.
+- **Prometheus KPI Guardrail Sheet** – baseline vs target vs alert ranges for reach, pipeline, win rate, CAC payback README.md#214-241.
 - **Measurement Spec** – metric definitions, filters, refresh cadence, owner column.
-- **Weekly Exec Packet** – combines dashboard screenshots, narrative summary, decision log (mirrors GTM Automation Engine Data Analyst deliverable).
+- **Weekly Exec Packet** – combines dashboard screenshots, narrative summary, decision log (mirrors Prometheus Data Analyst deliverable).
 
 ## Tips
 - Limit each dashboard view to one primary objective to avoid overload.
 - Embed links back to commands (`produce-campaign-report`, `monitor-channel-pacing`) for drilldowns.
 - Archive monthly snapshots for trend storytelling.
-- Adopt GTM Automation Engine cadence: Monday data QA, Tuesday ELT preview, Thursday exec meeting, Friday retro + action register updates.
+- Adopt Prometheus cadence: Monday data QA, Tuesday ELT preview, Thursday exec meeting, Friday retro + action register updates.
 - Highlight which KPIs are within guardrail, trending to alert, or breaching (RAG) so leadership can react quickly.
 - Pair with `docs/gtm-essentials.md` tools: Context7 for latest GA4 docs, Serena for patching data models, Sequential Thinking for retro facilitation.
 
-## GTM Automation Engine Dashboard Governance Overlay
+## Prometheus Dashboard Governance Overlay
 1. **Data QA Loop** – run freshness + anomaly checks before distributing (log results in audit trail).
 2. **Narrative Structure** – use Story Arc to link KPI shifts to drivers and required decisions.
 3. **Action Register** – every dashboard delivery must include owner, due date, and status for prescribed actions.
-4. **Escalation** – if guardrail breach persists >2 weeks, escalate to Chief Product Officer / Sales Director per GTM Automation Engine governance.
+4. **Escalation** – if guardrail breach persists >2 weeks, escalate to Chief Product Officer / Sales Director per Prometheus governance.
 
-## KPI Guardrails (GTM Automation Engine Reference)
+## KPI Guardrails (Prometheus Reference)
 - Awareness (reach/impressions) ±8% window before alerting; >12% triggers campaign review.
 - Pipeline add ≥3x quota per quarter; warn at 2.5x.
 - Win rate ≥25% for in-quarter commit; escalate if <20%.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cross-link validator for Tejas Kembalkar GTM Automation Engine marketplace assets.
+"""Cross-link validator for Tejas Kembalkar Prometheus marketplace assets.
 
 This script ensures two-way consistency between `.claude-plugin/marketplace.json`
 references and the files that live under `plugins/*`. It catches cases where a

@@ -1,4 +1,4 @@
-# gtm-automation-engine
+# Prometheus
 
 > Agentic GTM automation platform: an autonomous outbound loop (scout → writer → rep → closer) with a governance/compliance gate, heartbeat + shared memory, and a plugin suite.
 
@@ -7,7 +7,7 @@
 **Architecture (4 cooperating repos).**
 | Repo | Role |
 |------|------|
-| `gtm-automation-engine` | Sales brain + control center: qualification, list-building, the cold-email formula, multi-threading, re-engagement |
+| `Prometheus (formerly gtm-automation-engine)` | Sales brain + control center: qualification, list-building, the cold-email formula, multi-threading, re-engagement |
 | [`Argus`](https://github.com/tejaskembalkar-ship-it/Argus) | Reliability + governance: compliance checks, security scanning, verification loops |
 | [`Daedalus`](https://github.com/tejaskembalkar-ship-it/Daedalus) | Self-improving runtime: durable memory, skill creation, scheduled automations |
 | [`Valkyrie`](https://github.com/tejaskembalkar-ship-it/Valkyrie) | Signal research: self-healing scrapers + MCP server for live buying signals |
@@ -20,14 +20,38 @@ Built with AI-assisted development; third-party components are credited in [NOTI
 
 ---
 
+## Renamed to Prometheus
+
+This project is now branded as `Prometheus`.
+For compatibility, the repository URL and technical marketplace install identifier remain unchanged for now:
+
+- Repo URL: `https://github.com/tejaskembalkar-ship-it/gtm-automation-engine`
+- Marketplace install: `/plugin marketplace add tejaskembalkar-ship-it/gtm-automation-engine`
+
 ## What it does
 
-GTM Automation Engine automates repetitive GTM work so teams can focus on strategy, relationships, and revenue:
+Prometheus automates repetitive GTM work so teams can focus on strategy, relationships, and revenue:
 
 - **Prospecting**: Lead qualification, list building, multi-threading, cold-email drafting
 - **Orchestration**: Multi-step workflows across nurture, ABM, launches, analytics, and handoffs
 - **Governance**: Rules-of-Engagement (workable-contact policy) gates before any outbound touch
 - **Autonomous loop**: Scout → Writer → Rep → Closer cycle with heartbeat cadence and shared memory
+
+## Pitch narrative (reel aligned)
+
+Prometheus is the sales brain in a governed autonomous GTM stack.
+It is designed to generate a net-new revenue pipeline by combining:
+
+- new signal discovery from non-traditional channels via Valkyrie
+- cross-verification and compliance enforcement via Argus
+- durable memory and self-healing execution via Daedalus (Hermes)
+- existing CRM/RevOps systems rather than replacing them
+
+Outcome target:
+
+- reduce manual SDR research and hygiene hours
+- recover dormant records into workable pipeline
+- scale account coverage with compute and automation instead of linear headcount
 
 ---
 
@@ -104,7 +128,7 @@ Ask Claude to apply skills from `sales-assistant/skills/`:
 ## Repository layout
 
 ```text
-gtm-automation-engine/
+Prometheus/
 ├── .claude-plugin/marketplace.json   # Marketplace manifest (67 plugins)
 ├── plugins/                          # Plugin suite + autonomous-outbound-loop
 ├── sales-assistant/                  # Outbound qualification and copy skills

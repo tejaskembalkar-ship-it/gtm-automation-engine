@@ -177,7 +177,7 @@ def build_new_frontmatter(metadata: dict, skill_path: Path) -> str:
     if "metadata" not in metadata:
         lines.extend([
             "metadata:",
-            "  author: gtm-automation-engine",
+            "  author: Prometheus",
             '  version: "1.0"',
             f"  category: {category}",
         ])

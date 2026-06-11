@@ -13,8 +13,8 @@ usage: /renewal-orchestration:forecast-renewals --window 90d --segment enterpris
 - **include-expansion** – true/false toggle to incorporate upsell scenarios.
 - **confidence-threshold** – percentage for highlighting low-confidence projections.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Based on GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Based on Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Forecast builds usually run **pipeline** (data → segmentation → scenarios → commentary → packaging). If segmentation + scenario modeling can parallelize, note a **diamond** segment and merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing objective, filters, task IDs, parallel groups, dependency graph (CS Ops, Finance, Product), error handling, and success metrics (forecast accuracy, coverage %, confidence spread).
@@ -40,9 +40,9 @@ usage: /renewal-orchestration:forecast-renewals --window 90d --segment enterpris
 - `cs-ops-partner` – ensures data integrity + automation hooks.
 - `renewal-playbooks` skill – maps forecast insights to plays.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Exec Sponsor covering Renewal Director commentary) when specialists unavailable.
-- **Escalation triggers**: if accuracy or confidence guardrails fall below thresholds twice in a row, escalate to Renewal Director + Finance leadership per GTM Automation Engine rip-cord.
-- **Plan maintenance**: update plan JSON/change log whenever segments, scenario assumptions, or deliverables change to maintain GTM Automation Engine audit parity.
+- **Escalation triggers**: if accuracy or confidence guardrails fall below thresholds twice in a row, escalate to Renewal Director + Finance leadership per Prometheus rip-cord.
+- **Plan maintenance**: update plan JSON/change log whenever segments, scenario assumptions, or deliverables change to maintain Prometheus audit parity.
 
 ---

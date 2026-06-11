@@ -13,8 +13,8 @@ usage: /partner-co-marketing-orchestration:manage-assets --campaign "AI Launch T
 - **locales** – optional list of localization requirements.
 - **compliance** – optional flags for regulated industries.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Asset management typically runs **pipeline** (inventory → guardrails → approvals → versioning → distribution). If approvals across partners can run in parallel, document a **diamond** segment and merge gate in the plan.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing campaign, repositories, task IDs, partner owners, dependency graph (legal, translation, DAM), error handling, and success metrics (approval SLA, asset quality, localization coverage).
@@ -40,9 +40,9 @@ usage: /partner-co-marketing-orchestration:manage-assets --campaign "AI Launch T
 - `asset-approval` skill – enforces review workflows and evidence capture.
 - `co-branding` skill – validates visual/messaging requirements.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Partner Marketer covering Asset Manager) when leads unavailable.
-- **Escalation triggers**: if approvals exceed SLA twice, compliance issues arise, or assets violate guardrails, escalate per GTM Automation Engine rip-cord to partner governance committee.
+- **Escalation triggers**: if approvals exceed SLA twice, compliance issues arise, or assets violate guardrails, escalate per Prometheus rip-cord to partner governance committee.
 - **Plan maintenance**: update plan JSON/change log whenever repositories, approvers, or compliance scopes shift.
 
 ---

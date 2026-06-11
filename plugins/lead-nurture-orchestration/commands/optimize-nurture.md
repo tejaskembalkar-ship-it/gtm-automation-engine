@@ -13,8 +13,8 @@ usage: /lead-nurture-orchestration:optimize-nurture --window 30d --kpis "activat
 - **experiments** – optional list of running tests to review.
 - **alerts** – optional thresholds for escalations.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Based on GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Based on Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Optimization usually runs **pipeline** (data → insights → experiments → action plan → governance). If insights and experiment analysis can proceed in parallel, log a **diamond** segment + merge gate.
 - **Plan schema**: Update `.claude/plans/plan-<timestamp>.json` with data sources, query/metric owners, experiment IDs, remediation tasks, risk guardrails, error handling, and success targets (activation %, pipeline lift, unsub ceiling).
@@ -40,9 +40,9 @@ usage: /lead-nurture-orchestration:optimize-nurture --window 30d --kpis "activat
 - `nurture-testing` skill – validates experiment rigor.
 - `lifecycle-cadence` skill – checks pacing vs fatigue thresholds.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: record substitutes (e.g., Lifecycle Cadence covering analytics) when primary owners unavailable.
 - **Escalation triggers**: if activation/pipeline KPIs fall below guardrail for two consecutive windows, invoke lifecycle rip-cord and notify Marketing + Sales leadership.
-- **Plan maintenance**: every optimization cycle must append results + changes to the plan JSON and status packets, matching GTM Automation Engine audit expectations.
+- **Plan maintenance**: every optimization cycle must append results + changes to the plan JSON and status packets, matching Prometheus audit expectations.
 
 ---

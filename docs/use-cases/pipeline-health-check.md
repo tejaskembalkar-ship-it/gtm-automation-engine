@@ -37,7 +37,7 @@
 ## Prerequisites
 
 - [ ] Claude Code installed
-- [ ] GTM Automation Engine marketplace added
+- [ ] Prometheus marketplace added
 - [ ] `sales-pipeline` plugin installed
 - [ ] Access to your CRM data (Salesforce, HubSpot, etc.)
 

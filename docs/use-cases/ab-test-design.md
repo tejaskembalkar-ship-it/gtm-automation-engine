@@ -37,7 +37,7 @@
 ## Prerequisites
 
 - [ ] Claude Code installed
-- [ ] GTM Automation Engine marketplace added
+- [ ] Prometheus marketplace added
 - [ ] `growth-experiments` plugin installed
 - [ ] Baseline metrics available
 - [ ] Testing tool access (Optimizely, VWO, Google Optimize, etc.)

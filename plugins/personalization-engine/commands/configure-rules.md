@@ -13,8 +13,8 @@ usage: /personalization-engine:configure-rules --initiative "PLG Onboarding" --e
 - **change_type** – net-new, update, rollback.
 - **approvers** – optional stakeholders for governance sign-off.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Rule configuration generally runs **pipeline** (pre-flight → decision build → variant mapping → QA → deployment). If decision build + variant prep happen in parallel, note a **diamond** block with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing initiative, environments, dependency graph (data eng, creative, QA, governance), error handling, and success metrics (latency, personalization lift, incident count).
@@ -41,9 +41,9 @@ usage: /personalization-engine:configure-rules --initiative "PLG Onboarding" --e
 - `content-variants` skill – tracks asset requirements + approvals.
 - `governance` skill – enforces change controls and compliance steps.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., governance lead covering architect) when owners unavailable.
-- **Escalation triggers**: if QA fails twice, latency spikes, or privacy gate blocks deployment, trigger GTM Automation Engine rip-cord and log remediation in plan JSON.
+- **Escalation triggers**: if QA fails twice, latency spikes, or privacy gate blocks deployment, trigger Prometheus rip-cord and log remediation in plan JSON.
 - **Plan maintenance**: update plan JSON/change log when rule sets, environments, or deployment windows change so reviewers can trace history.
 
 ---

@@ -1,5 +1,5 @@
 {
-  "_comment": "GTM Automation Engine autonomous outbound loop configuration. Copy to workspace/autonomous-loop/loop-config.json",
+  "_comment": "Prometheus autonomous outbound loop configuration. Copy to workspace/autonomous-loop/loop-config.json",
   "version": "1.0.0",
   "owner": "Tejas Kembalkar",
   "copyright": "2026 Tejas Kembalkar",

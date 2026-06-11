@@ -13,8 +13,8 @@ usage: /renewal-orchestration:orchestrate-renewal-play --account "ACME Corp" --t
 - **play** – playbook identifier (exec-save, value-realization, pricing-refresh, adoption-accelerator).
 - **deadline** – renewal date or milestone to anchor the plan.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Renewal plays generally run **pipeline** (context → customization → tasks → enablement → governance). If enablement + task orchestration can run in parallel, log a **diamond** segment with merge gate.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing objective, risk tier, task IDs, parallel groups, dependency graph (exec sponsor, product, finance), error handling, and success metrics (renewal %, expansion, churn risk reduction).
@@ -41,9 +41,9 @@ usage: /renewal-orchestration:orchestrate-renewal-play --account "ACME Corp" --t
 - `renewal-playbooks` skill – provides templates and messaging blocks.
 - `deal-desk` skill – aligns commercial terms + approvals.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Renewal Director covering Exec Sponsor) if stakeholders unavailable.
-- **Escalation triggers**: if risk tier remains red after two checkpoints or milestones slip twice, escalate to CRO and Product/Finance partners per GTM Automation Engine rip-cord.
-- **Plan maintenance**: update plan JSON/change log whenever play selection, stakeholders, or escalation paths change, keeping audit parity with GTM Automation Engine procedures.
+- **Escalation triggers**: if risk tier remains red after two checkpoints or milestones slip twice, escalate to CRO and Product/Finance partners per Prometheus rip-cord.
+- **Plan maintenance**: update plan JSON/change log whenever play selection, stakeholders, or escalation paths change, keeping audit parity with Prometheus procedures.
 
 ---

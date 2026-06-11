@@ -22,23 +22,23 @@ description: Use when diagnosing crawl/index issues, performance regressions, or
 - **Migrations** – pre/post launch checklist, redirect maps, monitoring dashboards.
 - **CWV Improvements** – prioritized backlog (LCP, INP, CLS fixes) with eng dependencies.
 - **International SEO** – hreflang matrix, localized sitemaps, translation QA.
-- **GTM Automation Engine Audit Checklist** – five-pass review (crawl → index → performance → schema → reporting) README.md#183-212.
+- **Prometheus Audit Checklist** – five-pass review (crawl → index → performance → schema → reporting) README.md#183-212.
 - **Issue Escalation Flow** – Marketing Director ↔ DevOps ↔ Content to fast-track blocking defects.
 
 ## Templates
 - Crawl issue tracker (URL, issue, severity, owner, status).
 - Core Web Vitals monitoring dashboard.
 - Structured data coverage sheet.
-- KPI guardrail sheet (sessions, rankings, conversions) with "alert" thresholds matching GTM Automation Engine governance cadence.
+- KPI guardrail sheet (sessions, rankings, conversions) with "alert" thresholds matching Prometheus governance cadence.
 
 ## Tips
 - Pair log-file analysis with Search Console stats to confirm real-world crawl behavior.
 - Automate regression alerts via Lighthouse CI or SpeedCurve.
 - Document every infra change with timestamp to correlate with ranking volatility.
-- Share Guardrail snapshots weekly using GTM Automation Engine-style status packet (target vs actual vs guardrail) to keep Sales + Execs aligned.
+- Share Guardrail snapshots weekly using Prometheus-style status packet (target vs actual vs guardrail) to keep Sales + Execs aligned.
 - Trigger rollback when three guardrail breaches occur in 24h or when crawl errors spike >25% vs baseline.
 
-## GTM Automation Engine SEO Escalation Workflow
+## Prometheus SEO Escalation Workflow
 1. **Detection** – SEO specialist flags issue via crawl report or KPI guardrail breach.
 2. **Triage** – assign severity (P0-P2) + owner across Engineering, Content, or RevOps.
 3. **Action** – implement fix, document via Serena patch or CMS change log.

@@ -13,8 +13,8 @@ usage: /personalization-engine:define-profiles --initiative "PLG Onboarding" --c
 - **constraints** – optional compliance, consent, or tooling notes.
 - **timeline** – optional delivery window.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Profile definition typically runs **diamond** (objective intake ↔ attribute inventory in parallel, reconverging into activation/governance) or **pipeline** when sequential; document pattern choice in plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing initiative, data sources, dependency graph (data eng, legal, privacy), error handling, and success metrics (attribute coverage %, consent integrity, activation lift).
@@ -40,7 +40,7 @@ usage: /personalization-engine:define-profiles --initiative "PLG Onboarding" --c
 - `customer-data-engineer` – validates data feasibility.
 - `decision-trees` skill – ensures logic structures align with downstream rules.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Customer Data Engineer covering Architect) when leads unavailable.
 - **Escalation triggers**: escalate if consent/compliance blockers occur twice or attribute coverage misses SLA; log remediation in plan JSON.
 - **Plan maintenance**: update plan JSON/change log when attributes, data sources, or governance cadences change.

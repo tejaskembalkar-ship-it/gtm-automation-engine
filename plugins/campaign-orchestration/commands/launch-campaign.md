@@ -50,8 +50,8 @@ This orchestrator coordinates 8+ specialized agents to execute comprehensive mar
 └──────────┘          └──────────────┘
 ```
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Based on GTM Automation Engine's orchestrator guidance plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Based on Prometheus's orchestrator guidance plugins/orchestrator/README.md#112-325.
 
 - **Pattern Selection**: default to **pipeline** (Strategy → Creative → Channels → Optimization). Switch to **diamond/fan-out** when creative/analytics work can parallelize; note pattern choice in the plan header.
 - **Plan Schema**: every `/campaign-orchestration` run must emit a JSON plan saved under `.claude/plans/plan-<timestamp>.json` with objective, complexity, stages, task IDs, parallelization block, context-passing notes, error handling, and success criteria.
@@ -328,7 +328,7 @@ Recommendation: [Next steps]
 | Budget overrun | Finance monitor | Channel reallocation | Same day |
 | Technical failure | System alerts | Backup activation | 1 hour |
 
-### GTM Automation Engine-Inspired Safeguards
+### Prometheus-Inspired Safeguards
 - **Retry strategy**: retry once immediately with adjusted parameters; on second failure, escalate to orchestrator for manual intervention.
 - **Fallback agents**: if specialized agents unavailable, document substitutions (e.g., Content Strategist covering Copywriter) in the plan.
 - **Escalation triggers**: if KPIs breach guardrails twice in 48h (see lifecycle-mapping skill), notify Marketing Director + RevOps lead.

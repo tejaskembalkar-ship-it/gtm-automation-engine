@@ -35,7 +35,7 @@
 ## Prerequisites
 
 - [ ] Claude Code installed
-- [ ] GTM Automation Engine marketplace added
+- [ ] Prometheus marketplace added
 - [ ] `sales-prospecting` plugin installed
 - [ ] Clear idea of your Ideal Customer Profile (ICP)
 

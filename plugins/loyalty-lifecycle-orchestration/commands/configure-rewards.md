@@ -13,8 +13,8 @@ usage: /loyalty-lifecycle-orchestration:configure-rewards --program "Tiered Loya
 - **regions** – optional localization list for compliance and fulfillment.
 - **approvers** – optional stakeholders (legal, finance, partner, ops).
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Reward configuration usually runs **pipeline** (catalog intake → fulfillment design → compliance QA → launch packet). If QA + compliance run in parallel, document a **diamond** block with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing catalog source, fulfillment automations, dependency graph (legal, finance, ops, vendors), error handling, and success metrics (SLA, redemption accuracy, fraud rate).
@@ -41,9 +41,9 @@ usage: /loyalty-lifecycle-orchestration:configure-rewards --program "Tiered Loya
 - `reward-ops` skill – enforces operational standards.
 - `loyalty-modeling` skill – confirms economics after final catalog changes.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Reward Ops covering Strategist) when approvers unavailable.
-- **Escalation triggers**: escalate if QA fails twice or compliance issues surface; follow GTM Automation Engine rip-cord and log remediation inside plan JSON.
+- **Escalation triggers**: escalate if QA fails twice or compliance issues surface; follow Prometheus rip-cord and log remediation inside plan JSON.
 - **Plan maintenance**: update plan JSON/change log whenever catalog, vendors, or launch dates shift for audit parity.
 
 ---

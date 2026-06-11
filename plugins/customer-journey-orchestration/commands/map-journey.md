@@ -13,8 +13,8 @@ usage: /customer-journey-orchestration:map-journey --persona "IT Director" --sco
 - **data_sources** – optional list of VOC/telemetry sources to emphasize.
 - **facilitators** – optional list of stakeholders joining workshops.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Based on GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Based on Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Journey mapping typically runs **pipeline** (discovery → workshop → evidence → gaps → synthesis). If workshop activities can split (e.g., persona + channel subgroups), log a **diamond** segment with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing persona, scope, task IDs, parallel groups, dependency graph (research, CX ops, product), error handling, and success metrics (gap closure %, NPS uplift, time-to-resolution).
@@ -40,9 +40,9 @@ usage: /customer-journey-orchestration:map-journey --persona "IT Director" --sco
 - `journey-mapping` skill – provides templates/checklists.
 - `research-lead` – injects VOC evidence.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Journey Ops Owner covering CX Strategist) when facilitators unavailable.
-- **Escalation triggers**: if critical gaps lack owners after two checkpoints or evidence quality falls below guardrails, escalate to CX + Product leadership per GTM Automation Engine rip-cord.
-- **Plan maintenance**: update plan JSON/change log when scope, facilitators, or data sources change to keep audit alignment with GTM Automation Engine procedures.
+- **Escalation triggers**: if critical gaps lack owners after two checkpoints or evidence quality falls below guardrails, escalate to CX + Product leadership per Prometheus rip-cord.
+- **Plan maintenance**: update plan JSON/change log when scope, facilitators, or data sources change to keep audit alignment with Prometheus procedures.
 
 ---

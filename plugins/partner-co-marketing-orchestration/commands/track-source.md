@@ -13,8 +13,8 @@ usage: /partner-co-marketing-orchestration:track-source --campaign "AI Launch To
 - **dimensions** – optional breakdowns (partner, channel, asset, region).
 - **attribution_model** – optional override (first-touch, last-touch, multi-touch).
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Tracking/reporting usually runs **pipeline** (gather → normalize → attribute → insights → reporting). If normalization + attribution can run in parallel (separate partners), log a **diamond** segment with merge gate.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` with campaign, data sources, task IDs, dependency graph (CRM, MAP, analytics), error handling, and success metrics (attribution confidence, SLA adherence, partner satisfaction).
@@ -40,9 +40,9 @@ usage: /partner-co-marketing-orchestration:track-source --campaign "AI Launch To
 - `attribution` skill – enforces methodology consistency.
 - `partner-marketer` – receives recommendations for next sprint.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: note substitutes (e.g., Partner Marketer covering Analytics Lead) if specialists unavailable.
-- **Escalation triggers**: if attribution accuracy drops below guardrails twice or partners dispute sourced pipeline, escalate to revenue/partner governance board per GTM Automation Engine rip-cord.
+- **Escalation triggers**: if attribution accuracy drops below guardrails twice or partners dispute sourced pipeline, escalate to revenue/partner governance board per Prometheus rip-cord.
 - **Plan maintenance**: update plan JSON/change log when models, data sources, or reporting cadences change to maintain audit parity.
 
 ---

@@ -22,7 +22,7 @@ description: Toolkit for structuring hypotheses, variants, guardrails, and measu
 - Experiment brief (context, hypothesis, design, metrics, launch checklist).
 - Guardrail register with thresholds + alerting rules.
 - Variant matrix for surfaces, messaging, and states.
-- **GTM Automation Engine Growth Backlog Board** – capture idea → sizing → prioritization scoring (ICE/RICE) README.md#183-212.
+- **Prometheus Growth Backlog Board** – capture idea → sizing → prioritization scoring (ICE/RICE) README.md#183-212.
 - **Weekly Experiment Packet** – includes KPI guardrails, qualitative notes, and next bets for Marketing Director + Sales Director.
 - **Rollback Playbook** – pre-built checklist tied to lifecycle-mapping rip-cord procedures.
 
@@ -30,18 +30,18 @@ description: Toolkit for structuring hypotheses, variants, guardrails, and measu
 - Pressure-test hypotheses with counter-metrics to avoid local optima.
 - Document data constraints early to avoid rework during build.
 - Pair with `guardrail-scorecard` to ensure sign-off before launch.
-- Apply GTM Automation Engine cadence: Monday backlog groom, Wednesday build review, Friday learnings sync.
+- Apply Prometheus cadence: Monday backlog groom, Wednesday build review, Friday learnings sync.
 - Require KPI guardrails per stage (activation, engagement, monetization) before authorizing build.
-- If a test risks Sales velocity, include Sales Director in approval routing per GTM Automation Engine governance.
+- If a test risks Sales velocity, include Sales Director in approval routing per Prometheus governance.
 
-## GTM Automation Engine Experiment Operating Model
+## Prometheus Experiment Operating Model
 1. **Backlog Intake** – ideas flow from GTM pods; Growth Marketer tags theme, objective, expected impact.
 2. **Prioritization** – score with RICE + qualitative "strategic fit" modifier; surface top 3 bets weekly.
 3. **Design & Instrumentation** – reference Serena/Context7 to patch code + confirm documentation.
 4. **Launch & Monitor** – use guardrail-scorecard to watch leading indicators (churn, complaints, latency).
 5. **Learning Loop** – run Sequential Thinking retro; document hypothesis, result, decision, follow-up in backlog card.
 
-## KPI Guardrails (GTM Automation Engine Reference)
+## KPI Guardrails (Prometheus Reference)
 - Activation rate change must stay within ±3% of baseline for Tier-1 segments.
 - Revenue per visitor cannot drop more than 2% for more than 48h.
 - Support tickets tied to experiment variant must remain <5% of total volume.
@@ -57,6 +57,6 @@ Week Ending: <Date>
 5. Upcoming Launches – dependencies, owners, open questions
 ```
 
-Share packet with Growth, Marketing Director, Sales Director, and RevOps to mirror GTM Automation Engine's cross-functional communication rhythm.
+Share packet with Growth, Marketing Director, Sales Director, and RevOps to mirror Prometheus's cross-functional communication rhythm.
 
 ---

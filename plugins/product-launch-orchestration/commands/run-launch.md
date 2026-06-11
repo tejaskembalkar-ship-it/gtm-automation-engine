@@ -13,8 +13,8 @@ usage: /product-launch-orchestration:run-launch --product "AI Copilot" --window 
 - **dependencies** – optional gating items (feature flag, pricing, legal approval).
 - **alerts** – optional monitoring thresholds (error rate, adoption, PR sentiment).
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Inspired by GTM Automation Engine orchestrator guidance plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Inspired by Prometheus orchestrator guidance plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Start with **pipeline** (timeline → comms → instrumentation → gates → command center). Use **diamond** when channel workstreams can run in parallel; note selection in plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` with objective, stages, parallel groups, agent assignments, context passing (e.g., feature readiness), error handling, and success criteria (launch KPIs).
@@ -40,7 +40,7 @@ usage: /product-launch-orchestration:run-launch --product "AI Copilot" --window 
 - `workstream-lead` – ensures deliverables per channel.
 - `war-room-ops` skill – defines command center rituals.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutions (e.g., Workstream Lead covering enablement) when specialists unavailable.
 - **Escalation triggers**: if launch KPIs (error rate, adoption, sentiment) breach guardrails twice within 24h, execute rollback path and notify Exec Sponsor per war-room ops skill.
 - **Plan maintenance**: revise plan JSON whenever dependencies, owners, or gates change; log updates in status packets.

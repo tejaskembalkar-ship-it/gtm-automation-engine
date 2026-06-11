@@ -1,4 +1,4 @@
-# GTM Automation Engine Workspace
+# Prometheus Workspace
 
 This workspace provides a consistent folder structure for all GTM agent operations. Use these directories to organize client work, campaigns, content, and deliverables.
 

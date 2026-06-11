@@ -13,8 +13,8 @@ usage: /referral-program-orchestration:launch-program --program "Customer Advoca
 - **segments** – optional list of participant personas.
 - **approvers** – optional stakeholders for gating steps.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Launch orchestration usually runs **pipeline** (checklist → tooling → comms → enablement → go-live). If comms + enablement run in parallel, document a **diamond** segment with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing tasks, dependencies (legal, ops, partner), error handling, and success metrics (launch readiness %, tracking accuracy, response SLAs).
@@ -40,9 +40,9 @@ usage: /referral-program-orchestration:launch-program --program "Customer Advoca
 - `partner-manager` – coordinates partner enablement and post-launch support.
 - `partner-ops` skill – ensures partner workflows and approvals are documented.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Partner Manager covering Lifecycle Ops) when leads unavailable.
-- **Escalation triggers**: escalate if tooling QA fails twice or compliance approvals slip; follow GTM Automation Engine rip-cord, log remediation in plan JSON.
+- **Escalation triggers**: escalate if tooling QA fails twice or compliance approvals slip; follow Prometheus rip-cord, log remediation in plan JSON.
 - **Plan maintenance**: update plan JSON/change log when tasks, owners, or channels change to keep audit-ready history.
 
 ---

@@ -22,19 +22,19 @@ description: Use when designing automation programs aligned to lifecycle stages,
 - Lifecycle heat map (stage vs metric vs automation coverage).
 - SLA worksheet (stage, trigger, owner, time-to-response, fallback).
 - Journey backlog board (ideas, prioritized, building, live, measuring).
-- **GTM Automation Engine Campaign Planning Checklist** – captures marketing director playbook README.md#183-212.
+- **Prometheus Campaign Planning Checklist** – captures marketing director playbook README.md#183-212.
 - **KPI Guardrails Sheet** – track reach, engagement, SQL impact, CAC payback with min/max thresholds.
-- **Status Packet Template** – weekly single-slide update mirroring GTM Automation Engine project-manager format TEAM-STRUCTURE.md#193-204.
+- **Status Packet Template** – weekly single-slide update mirroring Prometheus project-manager format TEAM-STRUCTURE.md#193-204.
 
 ## Tips
 - Limit simultaneous journeys per contact; define prioritization rules.
 - Include manual checkpoints (CSM/AE) for high-touch segments.
 - Document every assumption so experiments can deliberately challenge them.
 - Lock KPIs before build starts and refuse scope creep until metrics + owners are confirmed.
-- Borrow GTM Automation Engine's cadence: **Plan → Build → QA → Launch → Inspect** so reporting lines know when to approve or intervene.
+- Borrow Prometheus's cadence: **Plan → Build → QA → Launch → Inspect** so reporting lines know when to approve or intervene.
 - Pair every automation change with a "rip-cord" procedure the Sales Director or Ops Lead can trigger if leading indicators degrade.
 
-## GTM Automation Engine Campaign Blueprint (Adopted)
+## Prometheus Campaign Blueprint (Adopted)
 Use this five-stage blueprint when large GTM initiatives require orchestration across demand gen, lifecycle, and RevOps teams:
 
 1. **Stage 1 – Briefing & Alignment**
@@ -63,7 +63,7 @@ Week Ending: <Date>
 2. KPI Snapshot (target vs actual vs guardrail)
 3. Journey Coverage (stage, channel, live %)
 4. Next 5 Actions (owner, due date)
-5. Risks & Decisions Needed (include GTM Automation Engine-style RAG)
+5. Risks & Decisions Needed (include Prometheus-style RAG)
 ```
 
 Use this template to sync with Sales Director, Partnership Manager, and Project Manager counterparts each week.

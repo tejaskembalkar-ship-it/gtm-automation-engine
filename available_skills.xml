@@ -1,4 +1,5 @@
 <available_skills>
+  <!-- Display name: Prometheus. Compatibility: keep technical plugin ID tejaskembalkar-ship-it/gtm-automation-engine. -->
   <skill>
     <name>ab-testing</name>
     <description>Use when designing experiments for subject lines, offers, cadences, or</description>

@@ -13,8 +13,8 @@ usage: /partner-co-marketing-orchestration:co-plan-campaign --campaign "AI Launc
 - **objectives** – optional KPIs (pipeline, signups, ARR, adoption).
 - **audiences** – optional personas or regions.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Based on GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Based on Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Co-planning typically follows a **pipeline** (intake → messaging → channel → assets → governance). If channel and asset workstreams can run in parallel, log a **diamond** segment with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing objectives, partner roles, task IDs, dependencies (legal/compliance, asset repos, data sharing), error handling, and success metrics (pipeline, sourced revenue, lead targets).
@@ -40,9 +40,9 @@ usage: /partner-co-marketing-orchestration:co-plan-campaign --campaign "AI Launc
 - `co-branding` skill – enforces visual + messaging standards.
 - `asset-manager` – tracks deliverables and approval workflow.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: note substitutes (e.g., Partner Ops covering Partner Marketer) when stakeholders unavailable.
-- **Escalation triggers**: if approvals or legal checkpoints miss SLA twice or partners deviate from guardrails, escalate to governance council per GTM Automation Engine rip-cord.
+- **Escalation triggers**: if approvals or legal checkpoints miss SLA twice or partners deviate from guardrails, escalate to governance council per Prometheus rip-cord.
 - **Plan maintenance**: update plan JSON/change log whenever objectives, owners, or compliance requirements change to keep audit parity.
 
 ---

@@ -107,7 +107,7 @@ Multi-agent workflows for complex operations:
 - Optimize resource allocation
 
 #### Orchestration Best Practices
-> Derived from GTM Automation Engine's orchestrator system plugins/orchestrator/README.md#1-205.
+> Derived from Prometheus's orchestrator system plugins/orchestrator/README.md#1-205.
 
 1. **Assess Complexity First**
    - Orchestrate when work involves 6+ distinct tasks, multiple specialties, or parallel execution opportunities.
@@ -118,7 +118,7 @@ Multi-agent workflows for complex operations:
    - **Iterative/Conditional** for reviews, approvals, or guardrail-triggered branches.
    - Document the pattern choice in the plan so reviewers understand the architecture.
 3. **Standard Plan Structure**
-   - Include objective, complexity rating, strategy, stages with task IDs, parallelization block, context-passing details, error handling, and success criteria (see GTM Automation Engine JSON example plugins/orchestrator/README.md#283-325).
+   - Include objective, complexity rating, strategy, stages with task IDs, parallelization block, context-passing details, error handling, and success criteria (see Prometheus JSON example plugins/orchestrator/README.md#283-325).
    - Save plans under `.claude/plans/plan-<timestamp>.json` for auditing and reuse.
 4. **Bot + Tool Pairing**
    - Planner agent (Sonnet) designs the workflow.
@@ -134,7 +134,7 @@ Multi-agent workflows for complex operations:
    - Ensure success criteria + deliverables map to user goals.
    - Once approved, track execution status and update plan if scope changes.
 
-Use this checklist whenever authoring or reviewing GTM orchestration plans to stay aligned with GTM Automation Engine's orchestration standards.
+Use this checklist whenever authoring or reviewing GTM orchestration plans to stay aligned with Prometheus's orchestration standards.
 
 ## Common Workflows
 

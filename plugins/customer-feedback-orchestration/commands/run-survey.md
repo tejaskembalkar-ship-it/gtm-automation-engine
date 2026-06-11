@@ -14,8 +14,8 @@ usage: /customer-feedback-orchestration:run-survey --audience "admins" --goal ad
 - **incentive** – optional reward description or budget.
 - **sample_size** – desired number of responses (numeric).
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Survey orchestration typically runs **pipeline** (brief → question design → sampling → monitoring → handoff). If question design + sampling prep run in parallel, note a **diamond** block with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing audience, goals, sampling logic, dependency graph (legal, CS, research ops), error handling, and success metrics (response rate, completion %, demographic balance).
@@ -42,9 +42,9 @@ usage: /customer-feedback-orchestration:run-survey --audience "admins" --goal ad
 - `survey-design` skill – provides templates and guardrails.
 - `stakeholder-ops` skill – outlines approvals + comms.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., CS Analyst covering Research Lead) when leads unavailable.
-- **Escalation triggers**: if response rate misses guardrail twice or sampling bias detected, escalate via GTM Automation Engine rip-cord and log corrective actions in plan JSON.
+- **Escalation triggers**: if response rate misses guardrail twice or sampling bias detected, escalate via Prometheus rip-cord and log corrective actions in plan JSON.
 - **Plan maintenance**: update plan JSON/change log when audiences, question sets, or tooling stacks change to preserve audit parity.
 
 ---

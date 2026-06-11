@@ -13,8 +13,8 @@ usage: /intent-signal-orchestration:prioritize-accounts --segment fintech --tier
 - **include-customers** – true/false toggle for expansion plays.
 - **signals** – optional subset of signal types to weigh heavily.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Prioritization typically runs **pipeline** (score refresh → segmentation → narrative → gap check → activation mapping); if segmentation + narrative analysis run in parallel, document a **diamond** block with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing segments, scoring weights, dependency graph (RevOps, sales, automation), error handling, and success metrics (coverage %, activation lift, SLA on follow-ups).
@@ -41,7 +41,7 @@ usage: /intent-signal-orchestration:prioritize-accounts --segment fintech --tier
 - `signal-scoring` skill – documents weighting logic per tier.
 - `suppression-logic` skill – ensures risky accounts remain parked.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Sales Ops covering Analyst) when owners unavailable.
 - **Escalation triggers**: escalate if coverage gaps exceed threshold twice or suppression logic conflicts; log remediation in plan JSON.
 - **Plan maintenance**: update plan JSON/change log when tiers, thresholds, or weighting methodology change.

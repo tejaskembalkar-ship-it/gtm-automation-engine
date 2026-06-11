@@ -13,8 +13,8 @@ usage: /content-pipeline-orchestration:manage-production --pillar "AI readiness"
 - **qa** – include QA/evidence plan (default true).
 - **localization** – regions/languages requiring localization.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Pulled from GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Pulled from Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Production typically runs **pipeline** (tasks → owners → feedback → QA → packaging). Use **diamond** when localization or QA evidence can run parallel; document choice in the plan header.
 - **Plan schema**: Save or update `.claude/plans/plan-<timestamp>.json` with task IDs, asset references, tooling context, parallel groups, handoff requirements, error handling, and success criteria (on-time %, defect ceiling).
@@ -40,9 +40,9 @@ usage: /content-pipeline-orchestration:manage-production --pillar "AI readiness"
 - `asset-tracking` skill – ensures dependencies + metadata.
 - `distribution-lead` – receives handoff package for publishing.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Editorial Director covering Creative Producer) when specialists unavailable.
-- **Escalation triggers**: if QA defects, brand issues, or missed deadlines breach guardrails twice in 48h, escalate to Content + Growth leadership per GTM Automation Engine runbook.
-- **Plan maintenance**: update plan JSON and change log whenever assets, owners, or QA scope shift so audit trail mirrors GTM Automation Engine standards.
+- **Escalation triggers**: if QA defects, brand issues, or missed deadlines breach guardrails twice in 48h, escalate to Content + Growth leadership per Prometheus runbook.
+- **Plan maintenance**: update plan JSON and change log whenever assets, owners, or QA scope shift so audit trail mirrors Prometheus standards.
 
 ---

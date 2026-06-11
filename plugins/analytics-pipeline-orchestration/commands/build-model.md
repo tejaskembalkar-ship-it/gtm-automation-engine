@@ -13,8 +13,8 @@ usage: /analytics-pipeline-orchestration:build-model --use_case "pipeline veloci
 - **dependencies** – optional upstream tables or APIs.
 - **tests** – optional list of validations to enforce.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Modeling often runs **pipeline** (spec → blueprint → testing → deployment → docs). If testing + deployment prep can parallelize, log a **diamond** segment with merge gate.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` with objective, data lineage, task IDs, parallel groups, dependency matrix, error handling, and success metrics (freshness %, defect ceiling, SLA adherence).
@@ -40,9 +40,9 @@ usage: /analytics-pipeline-orchestration:build-model --use_case "pipeline veloci
 - `quality-gates` skill – ensures validation coverage.
 - `instrumentation` skill – confirms data contracts stay intact.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., BI Publisher covering modeling reviews) when specialists unavailable.
-- **Escalation triggers**: if freshness, defect, or SLA guardrails breach twice within 24h, escalate to Data + RevOps leadership per GTM Automation Engine runbook and consider rollback.
-- **Plan maintenance**: update plan JSON whenever dependencies, owners, or deployment cadence changes, keeping audit alignment with GTM Automation Engine standards.
+- **Escalation triggers**: if freshness, defect, or SLA guardrails breach twice within 24h, escalate to Data + RevOps leadership per Prometheus runbook and consider rollback.
+- **Plan maintenance**: update plan JSON whenever dependencies, owners, or deployment cadence changes, keeping audit alignment with Prometheus standards.
 
 ---

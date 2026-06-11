@@ -13,8 +13,8 @@ usage: /customer-feedback-orchestration:synthesize-feedback --window 60d --perso
 - **include-voice** – true/false to embed verbatim quotes.
 - **impact-lens** – arr | adoption | satisfaction to drive prioritization lens.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Mirrors GTM Automation Engine orchestrator blueprint plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Mirrors Prometheus orchestrator blueprint plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Feedback synthesis typically runs **pipeline** (aggregation → tagging → impact modeling → opportunity framing → narrative). If tagging + modeling can run in parallel, record a **diamond** block with merge gate in the plan header.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` capturing window, data feeds, dependency graph (CS, product, research, analytics), error handling, and success metrics (theme confidence, coverage %, time-to-synthesize).
@@ -41,9 +41,9 @@ usage: /customer-feedback-orchestration:synthesize-feedback --window 60d --perso
 - `insight-synthesis` skill – provides framing templates and storytelling patterns.
 - `survey-design` skill – highlights methodology caveats.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., CS Analyst covering Research Lead) when leads unavailable.
-- **Escalation triggers**: if data completeness or confidence metrics miss thresholds twice, escalate via GTM Automation Engine rip-cord and log remediation in plan JSON.
+- **Escalation triggers**: if data completeness or confidence metrics miss thresholds twice, escalate via Prometheus rip-cord and log remediation in plan JSON.
 - **Plan maintenance**: update plan JSON/change log when data sources, personas, or impact lenses change to preserve audit history.
 
 ---

@@ -1,9 +1,9 @@
-# GTM Automation Engine → Agent Skills Standard Migration Plan
+# Prometheus → Agent Skills Standard Migration Plan
 
 ## Executive Summary
 
 
-**Current State:** gtm-automation-engine has 67 plugins, 203 agents, 243 skills with a custom structure  
+**Current State:** Prometheus has 67 plugins, 203 agents, 243 skills with a custom structure  
 **Target State:** Full compliance with Agent Skills specification for interoperability with Claude Code, Cursor, VS Code, GitHub Copilot, OpenAI Codex, and other compatible agents
 
 ---
@@ -37,8 +37,8 @@
 
 | Requirement | Gap | Impact |
 |-------------|-----|--------|
-| Agents are NOT part of Agent Skills spec | Agents are custom to gtm-automation-engine | High |
-| Commands are NOT part of Agent Skills spec | Commands are custom to gtm-automation-engine | High |
+| Agents are NOT part of Agent Skills spec | Agents are custom to Prometheus | High |
+| Commands are NOT part of Agent Skills spec | Commands are custom to Prometheus | High |
 | Plugins structure is custom | Not in Agent Skills spec | High |
 | Marketplace JSON is custom | Not in Agent Skills spec | High |
 | No validation tooling integrated | Need `skills-ref` CLI | Medium |
@@ -62,7 +62,7 @@ description: What it does...        # Required (max 1024 chars)
 license: Apache-2.0                 # Optional but recommended
 compatibility: Claude Code          # Optional
 metadata:                           # Optional
-  author: gtm-automation-engine
+  author: Prometheus
   version: "1.0"
   category: sales|marketing|growth
 ---
@@ -164,12 +164,12 @@ skills-ref to-prompt plugins/*/skills/*/
 
 ### Phase 3: Repository Restructure (Priority: MEDIUM)
 
-**Goal:** Separate Agent Skills from custom gtm-automation-engine extensions
+**Goal:** Separate Agent Skills from custom Prometheus extensions
 
 #### 3.1 New Directory Structure
 
 ```
-gtm-automation-engine/
+Prometheus/
 ├── skills/                         # Agent Skills compliant (NEW)
 │   ├── sales/
 │   │   ├── cold-outreach/
@@ -270,7 +270,7 @@ description: {{description - max 1024 chars}}
 license: Apache-2.0
 compatibility: Claude Code (or similar products)
 metadata:
-  author: gtm-automation-engine
+  author: Prometheus
   version: "1.0"
   category: {{sales|marketing|growth|orchestration}}
 ---
@@ -302,14 +302,14 @@ metadata:
 
 ### Phase 5: Agents & Commands (Priority: LOW)
 
-**Note:** Agents and Commands are **NOT** part of the Agent Skills specification. They are custom extensions specific to gtm-automation-engine.
+**Note:** Agents and Commands are **NOT** part of the Agent Skills specification. They are custom extensions specific to Prometheus.
 
 #### 5.1 Document Custom Extensions
 
 Create clear documentation that:
 - Skills follow Agent Skills standard (portable)
-- Agents are gtm-automation-engine custom format (not portable)
-- Commands are gtm-automation-engine custom format (not portable)
+- Agents are Prometheus custom format (not portable)
+- Commands are Prometheus custom format (not portable)
 
 #### 5.2 Consider Future Standards
 
@@ -413,7 +413,7 @@ skills-ref to-prompt plugins/*/skills/*/
 
 ## Appendix: Current vs. Target Skill Format
 
-### Current Format (gtm-automation-engine)
+### Current Format (Prometheus)
 
 ```yaml
 ---
@@ -436,7 +436,7 @@ description: Define ABM account tiers, scoring logic, and coverage rules. Use wh
 license: Apache-2.0
 compatibility: Claude Code (or similar products)
 metadata:
-  author: gtm-automation-engine
+  author: Prometheus
   version: "1.0"
   category: orchestration
 ---

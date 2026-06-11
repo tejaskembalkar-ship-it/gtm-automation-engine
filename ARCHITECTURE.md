@@ -1,6 +1,17 @@
 # Architecture
 
-GTM Automation Engine is a Claude Code marketplace that combines a broad GTM plugin suite with a governed, always-on outbound agent loop. This document describes components, control/data flow, and the loop mechanics.
+Prometheus is a Claude Code marketplace that combines a broad GTM plugin suite with a governed, always-on outbound agent loop. This document describes components, control/data flow, and the loop mechanics.
+
+---
+
+## Platform repo map
+
+| Repo | Role |
+|---|---|
+| `Prometheus (formerly gtm-automation-engine)` | Sales brain and outbound control center |
+| `Argus` | Governance, compliance, and verification loops |
+| `Daedalus` | Hermes runtime: durable memory and self-healing |
+| `Valkyrie` | Signal discovery and self-healing scrapers |
 
 ---
 

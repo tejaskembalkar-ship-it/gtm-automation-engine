@@ -1,5 +1,8 @@
 {
   "name": "gtm-automation-engine",
+  "displayName": "Prometheus",
+  "title": "Prometheus",
+  "_compatibilityNote": "Keep technical name gtm-automation-engine so existing /plugin marketplace add references continue to work.",
   "description": "Comprehensive AI agents for sales, marketing, and growth teams",
   "version": "1.0.0",
   "owner": {

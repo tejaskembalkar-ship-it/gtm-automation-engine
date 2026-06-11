@@ -119,7 +119,7 @@ def run_filter(contacts):
     return results
 
 
-contacts = extract_contacts(r'C:\Users\tejas.kembalkar\.cursor\projects\c-Users-tejas-kembalkar-gtm-automation-engine\agent-tools\d59525c1-cafa-4f63-91fe-d15856e7b661.txt')
+contacts = extract_contacts(r'C:\Users\tejas.kembalkar\.cursor\projects\c-Users-tejas-kembalkar-Prometheus\agent-tools\d59525c1-cafa-4f63-91fe-d15856e7b661.txt')
 print('Total contacts parsed: {}'.format(len(contacts)))
 
 results = run_filter(contacts)

@@ -7,7 +7,7 @@ This repository combines original work by Tejas Kembalkar with adapted open-sour
 The plugin and skill marketplace under `plugins/` is **derived from and adapted from** an open-source GTM agents plugin marketplace licensed under the **Apache License 2.0**.
 
 - **Upstream**: Open-source GTM agents plugin marketplace (Apache-2.0)
-- **This repo**: Rebranded, genericized, and extended as **GTM Automation Engine**
+- **This repo**: Rebranded, genericized, and extended as **Prometheus**
 - **Modifications**: Employer-specific content removed; autonomous outbound loop added; documentation and governance assets re-authored
 - **Requirement**: Apache-2.0 requires preservation of copyright, license, and NOTICE attributions for derivative works. This file satisfies that obligation.
 
@@ -18,7 +18,7 @@ If you redistribute this project, include this NOTICES file and the `LICENSE` fi
 The scout → writer → rep → closer orchestration pattern, with heartbeat cadence and shared memory, was **inspired by** open-source GTM agent tooling released under the **MIT License**.
 
 - **Relationship**: Conceptual inspiration and architectural pattern; **re-authored** for this repository (not a verbatim copy)
-- **Original components here**: `ROE-GATE.md`, loop commands, agent prompts, workspace templates, and integration guidance written for GTM Automation Engine
+- **Original components here**: `ROE-GATE.md`, loop commands, agent prompts, workspace templates, and integration guidance written for Prometheus
 
 ## 3. Software dependencies
 
@@ -51,4 +51,4 @@ Portions of this repository were produced with AI-assisted development (Claude a
 ---
 
 **Maintainer**: [Tejas Kembalkar](https://github.com/tejaskembalkar-ship-it)  
-**Project**: [gtm-automation-engine](https://github.com/tejaskembalkar-ship-it/gtm-automation-engine)
+**Project**: [Prometheus](https://github.com/tejaskembalkar-ship-it/gtm-automation-engine)

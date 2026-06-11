@@ -49,7 +49,7 @@ Before Scout promotes a contact:
 
 No stage may override a `SKIP`. Writer and Rep must re-check if row age > 24h.
 
-## Reuse existing GTM Automation Engine plugins
+## Reuse existing Prometheus plugins
 
 | Need | Use |
 |------|-----|

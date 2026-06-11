@@ -13,8 +13,8 @@ usage: /lead-nurture-orchestration:configure-branches --journey "MM Onboarding" 
 - **assets** – optional asset list to wire.
 - **webhooks** – optional external integrations to include.
 
-### GTM Automation Engine Pattern & Plan Checklist
-> Lifted from GTM Automation Engine orchestrator practices plugins/orchestrator/README.md#112-325.
+### Prometheus Pattern & Plan Checklist
+> Lifted from Prometheus orchestrator practices plugins/orchestrator/README.md#112-325.
 
 - **Pattern selection**: Most branching config is a **pipeline** continuation of design-nurture. If QA + personalization can run parallel, explicitly log a **diamond** segment and define merge points.
 - **Plan schema**: Update `.claude/plans/plan-<timestamp>.json` (or create if standalone) with branch IDs, step references, tokens, webhook payloads, QA scenarios, and error handling. Note dependencies (assets, webhooks) and success criteria (activation %, latency).
@@ -40,9 +40,9 @@ usage: /lead-nurture-orchestration:configure-branches --journey "MM Onboarding" 
 - `personalization-logic` skill – ensures conditional content is accurate.
 - `nurture-testing` skill – enforces QA rigor.
 
-## GTM Automation Engine Safeguards
+## Prometheus Safeguards
 - **Fallback agents**: document substitutes (e.g., Marketing Ops Partner covering testing) if specialists unavailable.
 - **Escalation triggers**: if unsubscribe/spam complaints or latency guardrails breach twice in 48h, trigger lifecycle rip-cord and notify Marketing + Sales leadership.
-- **Plan maintenance**: each branching change requires updating plan JSON + change log; reference in status packets to keep audit trail aligned with GTM Automation Engine standards.
+- **Plan maintenance**: each branching change requires updating plan JSON + change log; reference in status packets to keep audit trail aligned with Prometheus standards.
 
 ---
