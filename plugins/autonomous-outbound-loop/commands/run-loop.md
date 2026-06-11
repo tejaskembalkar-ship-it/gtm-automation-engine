@@ -16,9 +16,9 @@ usage: /autonomous-outbound-loop:run-loop --mode tick|continuous --stage all|sco
 - **config** – optional path to `loop-config.json` (copy from `assets/loop-config.template.json`).
 - **force** – `true` bypasses pause flag only; never bypasses RoE (always false for compliance).
 
-### GTM Automation Engine Pattern and Plan Checklist
+### Prometheus Pattern and Plan Checklist
 
-> Mirrors GTM Automation Engine orchestrator blueprint `plugins/orchestrator/README.md`.
+> Mirrors Prometheus orchestrator blueprint `plugins/orchestrator/README.md`.
 
 - **Pattern selection**: Loop execution runs **pipeline** (RoE gate → scout → writer → rep → closer → telemetry). Parallel scout enrichment may use a **fan-out** segment with merge before Writer.
 - **Plan schema**: Save `.claude/plans/plan-<timestamp>.json` with objective, stage, dependency graph, RoE checkpoint IDs, and success metrics (workable rate, meetings booked, suppression integrity).
@@ -33,10 +33,12 @@ usage: /autonomous-outbound-loop:run-loop --mode tick|continuous --stage all|sco
 3. **Stage dispatch** – invoke agents in order for `all`, or single stage; each agent updates `WORKING.md` and `loop-state.json`.
 4. **Heartbeat** – Mission Control records tick in `PROGRESS.md`; emit `HEARTBEAT_OK` if queues healthy.
 5. **Stop conditions** – exit continuous mode on daily cap, error budget, operator pause, or compliance halt.
+6. **Hermes wrapper (optional)** – when `HERMES_ENABLED=true`, run stage handlers through `integrations/hermes/adapter.py` to load memory, execute, persist learnings, and recover from unhandled errors.
 
 ## Outputs
 
 - Updated `WORKING.md`, `loop-state.json`, and daily memory file.
+- When Hermes is enabled: updated memory snapshot in Daedalus-backed Hermes storage for `agent_id=prometheus`.
 - Tick summary (accounts processed, workable/skipped/flagged, handoffs).
 - Plan JSON entry in `.claude/plans` when running orchestrated sessions.
 
@@ -46,10 +48,11 @@ usage: /autonomous-outbound-loop:run-loop --mode tick|continuous --stage all|sco
 - `heartbeat-cadence`, `shared-memory`, `loop-orchestration`
 - `sales-assistant` contact filter (mandatory)
 
-## GTM Automation Engine safeguards
+## Prometheus safeguards
 
 - **Fallback agents**: Mission Control may run Writer QA or Rep logging if stage agent unavailable; no send without human approval in fallback mode.
 - **Escalation triggers**: two consecutive RoE failures on same account, or suppression conflict, halts loop and pages operator.
 - **Plan maintenance**: update plan JSON when stage mix or workspace path changes.
+- **Governance ordering**: Argus/RoE checks must run before any Hermes-initiated external action.
 
 ---

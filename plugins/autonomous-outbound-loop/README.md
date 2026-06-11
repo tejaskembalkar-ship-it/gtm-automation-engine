@@ -19,6 +19,20 @@ Always-on orchestration pattern for outbound: Scout, Writer, Rep, Closer, superv
 
 State persists under workspace/autonomous-loop/.
 
+## Hermes integration
+
+- Optional adapter: `integrations/hermes/adapter.py`
+- Feature flag: `HERMES_ENABLED=true`
+- Runtime order: governance and RoE checks execute first, then Hermes-backed stage execution
+- Shared memory: scout -> writer -> rep -> closer state is persisted through Hermes when enabled
+- Failure mode: unhandled stage exceptions trigger Hermes retry/recovery flow instead of immediate hard-fail
+
+## Salesforce dedup extension
+
+- Stub location: `integrations/salesforce_dedup_stub.py`
+- Purpose: prevent duplicate pipeline creation by checking existing CRM records before writer/rep stages
+- Status: Phase 1 stub (raises `NotImplementedError` until Phase 2 connector work)
+
 ## Compliance
 
 The loop does not bypass Rules of Engagement (workable-contact policy). Integrations: Salesforce, Outreach, Glean, ZoomInfo.
